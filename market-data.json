@@ -181421,5 +181421,85 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/morbylanga/farjestaden/sjobergs-gata-28/",
+    "a": "FÄRJESTADEN, MÖRBYLÅNGA",
+    "p": 1950000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Centrum-Laholm-Laholm-kommun-6020124",
+    "a": "Underhand",
+    "p": 995000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2.5rum-Centrum-Laholm-Laholm-kommun-6020125",
+    "a": "Underhand",
+    "p": 1095000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Tallstigen-2-Vasterhaninge-Haninge-kommun-6020227",
+    "a": "Tallstigen 2",
+    "p": 895000,
+    "m2": 57,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Edovagen-7H-Saltsjo-Boo-Nacka-kommun-6015728",
+    "a": "Edövägen 7H",
+    "p": 2450000,
+    "m2": 54,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Warfvinges-vag-7-4-tr-Kungsholmen-Stockholm-kommun-6020008",
+    "a": "Warfvinges väg 7, 4 tr",
+    "p": 4675000,
+    "m2": 54,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Olshammarsgatan-2-Backa-Goteborg-kommun-6019704",
+    "a": "Olshammarsgatan 2",
+    "p": 1395000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Angsgatan-4-Skurup-Skurup-kommun-6019535",
+    "a": "Ängsgatan 4",
+    "p": 4795000,
+    "m2": 30,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
   }
 ]
