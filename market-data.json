@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "4 795 000 KR",
-    "p": 4795000,
+    "a": "1 495 000 KR",
+    "p": 1495000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -105555,7 +105555,7 @@
   {
     "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/karlstad/centrum/hamngatan-32b/",
     "a": "CENTRUM, KARLSTAD",
-    "p": 1950000,
+    "p": 1750000,
     "m2": 0,
     "r": 3,
     "vI": 50,
@@ -168815,7 +168815,7 @@
   {
     "u": "https://sofu.se/projekt",
     "a": "SÖDRA KROPPKÄRR, KARLSTAD",
-    "p": 4595000,
+    "p": 3895000,
     "m2": 0,
     "r": 5,
     "vI": 50,
@@ -181498,6 +181498,96 @@
     "p": 4795000,
     "m2": 30,
     "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-5rum-Morkullagatan-6-Jarvastaden-Solna-kommun-6020013",
+    "a": "Morkullagatan 6",
+    "p": 6495000,
+    "m2": 110,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-5rum-Stjarnbildsgatan-12-Bergsjon-Goteborg-kommun-6019678",
+    "a": "Stjärnbildsgatan 12",
+    "p": 1795000,
+    "m2": 122,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Sagogangen-38-Backa-Goteborg-kommun-6019844",
+    "a": "Sagogången 38",
+    "p": 1995000,
+    "m2": 85,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Linne-Goteborg-kommun-6015630",
+    "a": "Underhand",
+    "p": 5990000,
+    "m2": 83,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Radmansvangen-Malmo-kommun-6016379",
+    "a": "Underhand",
+    "p": 5495000,
+    "m2": 90,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Trandared-Boras-kommun-6019963",
+    "a": "Underhand",
+    "p": 685000,
+    "m2": 43,
+    "r": 1,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Bifrost-Molndal-kommun-6018211",
+    "a": "Underhand",
+    "p": 2295000,
+    "m2": 62,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Varvsstaden-Malmo-kommun-6019807",
+    "a": "Underhand",
+    "p": 5895000,
+    "m2": 94,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Tradgardsgatan-11A-Centrum-Laholm-Laholm-kommun-6020124",
+    "a": "Trädgårdsgatan 11A",
+    "p": 1050000,
+    "m2": 0,
+    "r": 3,
     "vI": 50,
     "sI": 95,
     "lI": 5
