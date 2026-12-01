@@ -168815,7 +168815,7 @@
   {
     "u": "https://sofu.se/projekt",
     "a": "SÖDRA KROPPKÄRR, KARLSTAD",
-    "p": 3895000,
+    "p": 3595000,
     "m2": 0,
     "r": 5,
     "vI": 50,
@@ -178425,7 +178425,7 @@
   {
     "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/alvsbacka/lonngatan-10/",
     "a": "ÄLVSBACKA, SKELLEFTEÅ",
-    "p": 4500000,
+    "p": 4300000,
     "m2": 0,
     "r": 6,
     "vI": 50,
@@ -181589,6 +181589,136 @@
     "m2": 0,
     "r": 3,
     "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/hammaro/lillangen/vandgatan-11b/",
+    "a": "LILLÄNGEN, HAMMARÖ",
+    "p": 595000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Heden-Goteborg-kommun-6015286",
+    "a": "Underhand",
+    "p": 3375000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Gavlegatan-3-Vasastan-Stockholm-kommun-6020064",
+    "a": "Gävlegatan 3",
+    "p": 2995000,
+    "m2": 28,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Surbrunnsgatan-55-Vasastan-Stockholm-kommun-6020270",
+    "a": "Surbrunnsgatan 55",
+    "p": 3250000,
+    "m2": 30,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Lorensberg-Goteborg-kommun-6018610",
+    "a": "Underhand",
+    "p": 8950000,
+    "m2": 95,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Simrislund-Simrishamn-kommun-6020151",
+    "a": "Underhand",
+    "p": 3575000,
+    "m2": 79,
+    "r": 6,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Radhus-5rum-Ingeborgs-vag-33-Odenslunda-Upplands-Vasby-kommun-6018897",
+    "a": "Ingeborgs väg 33",
+    "p": 4150000,
+    "m2": 36,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Davidshall-Malmo-kommun-5998897",
+    "a": "Underhand",
+    "p": 3495000,
+    "m2": 65,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Nasbychaussen-64A-Nasby-Kristianstad-kommun-6018134",
+    "a": "Näsbychaussén 64A",
+    "p": 895000,
+    "m2": 67,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Ostra-Sorgenfri-Malmo-kommun-6016702",
+    "a": "Underhand",
+    "p": 1350000,
+    "m2": 60,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-Soderslatt-Trelleborg-kommun-5986758",
+    "a": "Underhand",
+    "p": 8995000,
+    "m2": 233,
+    "r": 0,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-Skummeslovsstrand-Laholm-kommun-6020158",
+    "a": "Underhand",
+    "p": 4495000,
+    "m2": 114,
+    "r": 0,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Skummeslovsstrand-Laholm-kommun-6019674",
+    "a": "Underhand",
+    "p": 5795000,
+    "m2": 150,
+    "r": 5,
+    "vI": 80,
     "sI": 95,
     "lI": 5
   }
