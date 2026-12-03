@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "1 495 000 KR",
-    "p": 1495000,
+    "a": "3 595 000 KR",
+    "p": 3595000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -168815,7 +168815,7 @@
   {
     "u": "https://sofu.se/projekt",
     "a": "SÖDRA KROPPKÄRR, KARLSTAD",
-    "p": 3595000,
+    "p": 3895000,
     "m2": 0,
     "r": 5,
     "vI": 50,
@@ -179055,7 +179055,7 @@
   {
     "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/skalby/skraddaretorpsvagen-1a/",
     "a": "SKÄLBY , KALMAR",
-    "p": 1650000,
+    "p": 1595000,
     "m2": 0,
     "r": 3,
     "vI": 50,
@@ -181719,6 +181719,136 @@
     "m2": 150,
     "r": 5,
     "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/karlstad/tingvallastaden/vastra-kanalgatan-113/",
+    "a": "TINGVALLASTADEN, KARLSTAD",
+    "p": 2495000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/ornaset/krongardsringen-3/",
+    "a": "ÖRNÄSET, LULEÅ",
+    "p": 1295000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1.5rum-Brunnshusgatan-21A-Centrum-Harnosand-kommun-6018334",
+    "a": "Brunnshusgatan 21A",
+    "p": 175000,
+    "m2": 41,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Vallbacken-Gavle-kommun-6020041",
+    "a": "Underhand",
+    "p": 1795000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Savedalen-Partille-kommun-6017493",
+    "a": "Underhand",
+    "p": 2650000,
+    "m2": 83,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Bygatan-17-Hastveda-Hassleholm-kommun-6020473",
+    "a": "Bygatan 17",
+    "p": 1650000,
+    "m2": 50,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-9rum-Ostra-Jarnvagsgatan-18-Hastveda-Hassleholm-kommun-6019663",
+    "a": "Östra Järnvägsgatan 18",
+    "p": 1395000,
+    "m2": 111,
+    "r": 9,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Postgatan-3-Inom-Vallgraven-Goteborg-kommun-6019841",
+    "a": "Postgatan 3",
+    "p": 5490000,
+    "m2": 103,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Limhamns-Sjostad-Malmo-kommun-6020003",
+    "a": "Underhand",
+    "p": 5395000,
+    "m2": 103,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Radhus-5rum-Brandholmen-Nykoping-kommun-6016380",
+    "a": "Underhand",
+    "p": 3495000,
+    "m2": 149,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Langbyn-Orebro-kommun-5986628",
+    "a": "Underhand",
+    "p": 6500000,
+    "m2": 72,
+    "r": 6,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Hjarup-Staffanstorp-kommun-6020472",
+    "a": "Underhand",
+    "p": 1595000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Lindholmen-Goteborg-kommun-5941484",
+    "a": "Underhand",
+    "p": 2295000,
+    "m2": 25,
+    "r": 1,
+    "vI": 50,
     "sI": 95,
     "lI": 5
   }
