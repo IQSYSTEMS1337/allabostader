@@ -182011,5 +182011,205 @@
     "vI": 50,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/soder/frejagatan-5/",
+    "a": "SÖDER, VÄXJÖ",
+    "p": 1095000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/centrum/storangsgatan-3a2/",
+    "a": "CENTRUM, VÄXJÖ",
+    "p": 4000000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/lessebo/hovmantorp/strandgatan-25/",
+    "a": "HOVMANTORP, LESSEBO",
+    "p": 3995000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/lovskatan/genvagen-102/",
+    "a": "LÖVSKATAN, LULEÅ",
+    "p": 1995000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/centrum/vastra-varvsgatan-14a/",
+    "a": "CENTRUM, LULEÅ",
+    "p": 1495000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Linneplatsen-3-Linne-Goteborg-kommun-6018378",
+    "a": "Linnéplatsen 3",
+    "p": 6695000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Linnegatan-70-Linne-Goteborg-kommun-6019553",
+    "a": "Linnégatan 70",
+    "p": 7995000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Pilgatan-26-2-tr-Kungsholmen-Stockholm-kommun-6020377",
+    "a": "Pilgatan 26, 2 tr",
+    "p": 9475000,
+    "m2": 75,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Rollekebacken-6-Hasselby-Sodra-Villastad-Stockholm-kommun-6019815",
+    "a": "Röllekebacken 6",
+    "p": 8950000,
+    "m2": 21,
+    "r": 6,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Per-Olsgatan-4C-Centrum-Solvesborg-kommun-6020614",
+    "a": "Per Olsgatan 4C",
+    "p": 950000,
+    "m2": 64,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Drottningtorget-Malmo-kommun-6016657",
+    "a": "Underhand",
+    "p": 2395000,
+    "m2": 52,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-7rum-Landshovdingevagen-4-Asljunga-Orkelljunga-kommun-6019852",
+    "a": "Landshövdingevägen 4",
+    "p": 1195000,
+    "m2": 104,
+    "r": 7,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Farjevagen-43-Alno-Sundsvall-kommun-6020192",
+    "a": "Färjevägen 43",
+    "p": 895000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Ladugardsangen-Orebro-kommun-6020574",
+    "a": "Underhand",
+    "p": 2495000,
+    "m2": 115,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Gronviken-142-Alno-Sundsvall-kommun-6019877",
+    "a": "Grönviken 142",
+    "p": 4500000,
+    "m2": 12,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Johannes-plan-5-VasastanNorrmalm-Stockholm-kommun-6020244",
+    "a": "Johannes plan 5",
+    "p": 19950000,
+    "m2": 137,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Gardselvagen-7-Hojersdal-Gavle-kommun-6017693",
+    "a": "Gärdselvägen 7",
+    "p": 3790000,
+    "m2": 118,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Sorbyangen-Orebro-kommun-6020017",
+    "a": "Underhand",
+    "p": 1995000,
+    "m2": 62,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Halsovagen-41B-Centrum-Helsingborg-kommun-6020250",
+    "a": "Hälsovägen 41B",
+    "p": 2095000,
+    "m2": 88,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Sodra-vagen-48-Kvarnholmen-Nacka-kommun-6020568",
+    "a": "Södra vägen 48",
+    "p": 9590000,
+    "m2": 90,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
   }
 ]
