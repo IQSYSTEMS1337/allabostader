@@ -182211,5 +182211,25 @@
     "vI": 50,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Stampen-Goteborg-kommun-6019448",
+    "a": "Underhand",
+    "p": 3385000,
+    "m2": 60,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Elinegard-Malmo-kommun-6019607",
+    "a": "Underhand",
+    "p": 2350000,
+    "m2": 59,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
   }
 ]
