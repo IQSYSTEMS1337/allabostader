@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "1 495 000 KR",
-    "p": 1495000,
+    "a": "4 795 000 KR",
+    "p": 4795000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -179445,7 +179445,7 @@
   {
     "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/mo-i-ranagatan-170/",
     "a": "SKELLEFTEÅ",
-    "p": 1300000,
+    "p": 1200000,
     "m2": 0,
     "r": 3,
     "vI": 50,
@@ -182228,6 +182228,86 @@
     "p": 2350000,
     "m2": 59,
     "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/sodra-sunderbyn/osterbyvagen-1/",
+    "a": "SÖDRA SUNDERBYN, LULEÅ",
+    "p": 3995000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/centrum/tullgatan-25/",
+    "a": "CENTRUM, LULEÅ",
+    "p": 1395000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-5rum-Triangeln-Malmo-kommun-6019467",
+    "a": "Underhand",
+    "p": 6800000,
+    "m2": 120,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Huskvarna-soder-Jonkoping-kommun-6020688",
+    "a": "Underhand",
+    "p": 1295000,
+    "m2": 66,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Askegatan-2A-Nyvang-Astorp-kommun-6020665",
+    "a": "Askegatan 2A",
+    "p": 3095000,
+    "m2": 149,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2.5rum-Triangeln-Malmo-kommun-6020002",
+    "a": "Underhand",
+    "p": 3295000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Kungsgatan-51A-Soderhamn-Soderhamn-kommun-6016829",
+    "a": "Kungsgatan 51A",
+    "p": 475000,
+    "m2": 52,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Hadar-Grudes-gata-13-Inre-hamn-Karlstad-kommun-6019727",
+    "a": "Hadar Grudes gata 13",
+    "p": 1875000,
+    "m2": 64,
+    "r": 3,
     "vI": 80,
     "sI": 95,
     "lI": 5
