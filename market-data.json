@@ -168815,7 +168815,7 @@
   {
     "u": "https://sofu.se/projekt",
     "a": "SÖDRA KROPPKÄRR, KARLSTAD",
-    "p": 3895000,
+    "p": 3595000,
     "m2": 0,
     "r": 5,
     "vI": 50,
@@ -182308,6 +182308,136 @@
     "p": 1875000,
     "m2": 64,
     "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/soder/drottninggatan-16/",
+    "a": "SÖDER, VÄXJÖ",
+    "p": 1850000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/rockneby/ryssbyvagen-59/",
+    "a": "ROCKNEBY, KALMAR",
+    "p": 1200000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/skalby/fatabursvagen-17b2/",
+    "a": "SKÄLBY , KALMAR",
+    "p": 750000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/karlstad/rud/fadderortsgatan-15/",
+    "a": "RUD, KARLSTAD",
+    "p": 995000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Flatas-Goteborg-kommun-6004297",
+    "a": "Underhand",
+    "p": 2490000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Kommersiellt-Poppelvagen-7-and-Askvagen-15-Vallvik-Soderhamn-kommun-6020172",
+    "a": "Poppelvägen 7 & Askvägen 15",
+    "p": 4495000,
+    "m2": 496,
+    "r": 0,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Lindome-Molndal-kommun-6016716",
+    "a": "Underhand",
+    "p": 7500000,
+    "m2": 80,
+    "r": 6,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Nobeltorget-Malmo-kommun-6019952",
+    "a": "Underhand",
+    "p": 1345000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Jarnbrott-Goteborg-kommun-6019667",
+    "a": "Underhand",
+    "p": 4495000,
+    "m2": 115,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Dalhemsvagen-31C-Dalhem-Helsingborg-kommun-6020559",
+    "a": "Dalhemsvägen 31C",
+    "p": 1340000,
+    "m2": 101,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Dalabadet-Trelleborg-kommun-6020306",
+    "a": "Underhand",
+    "p": 3695000,
+    "m2": 110,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Sodra-vagen-62-Kvarnholmen-Nacka-kommun-6020571",
+    "a": "Södra vägen 62",
+    "p": 4390000,
+    "m2": 45,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Luxgatan-13-Lilla-Essingen-Stockholm-kommun-6017004",
+    "a": "Luxgatan 13",
+    "p": 2995000,
+    "m2": 41,
+    "r": 1,
     "vI": 80,
     "sI": 95,
     "lI": 5
