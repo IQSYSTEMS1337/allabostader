@@ -182441,5 +182441,75 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/bjornakersgatan-6/",
+    "a": "SKELLEFTEÅ",
+    "p": 1295000,
+    "m2": 0,
+    "r": 6,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/mjolkudden/radiomasten-115/",
+    "a": "MJÖLKUDDEN, LULEÅ",
+    "p": 3595000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Abraham-Backgatan-9D-Soderhamn-Soderhamn-kommun-6020772",
+    "a": "Abraham Bäckgatan 9D",
+    "p": 750000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Ponnyvagen-1-Ludvigsborg-Horby-kommun-6020054",
+    "a": "Ponnyvägen 1",
+    "p": 3480000,
+    "m2": 131,
+    "r": 6,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Abraham-Backgatan-13A-Soderhamn-Soderhamn-kommun-6020456",
+    "a": "Abraham Bäckgatan 13A",
+    "p": 295000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-7rum-Nobble-116-Rockneby-Kalmar-kommun-5982559",
+    "a": "Nöbble 116",
+    "p": 2550000,
+    "m2": 315,
+    "r": 7,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-10rum-Skintebo-Goteborg-kommun-6019950",
+    "a": "Underhand",
+    "p": 12500000,
+    "m2": 213,
+    "r": 10,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
   }
 ]
