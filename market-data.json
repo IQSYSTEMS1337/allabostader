@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "4 795 000 KR",
-    "p": 4795000,
+    "a": "1 495 000 KR",
+    "p": 1495000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -182508,6 +182508,96 @@
     "p": 12500000,
     "m2": 213,
     "r": 10,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-5rum-Stampen-Goteborg-kommun-6020498",
+    "a": "Underhand",
+    "p": 5875000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-Bagareliden-8-Laholm-Laholm-kommun-6017578",
+    "a": "Bagareliden 8",
+    "p": 3800000,
+    "m2": 215,
+    "r": 0,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Gamlestadstorget-18-Gamlestaden-Goteborg-kommun-6020267",
+    "a": "Gamlestadrget 18",
+    "p": 2300000,
+    "m2": 57,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Tranebergsvagen-62-Traneberg-Stockholm-kommun-6020263",
+    "a": "Tranebergsvägen 62",
+    "p": 2450000,
+    "m2": 38,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Timotejvagen-7-Norrala-Soderhamn-kommun-6020525",
+    "a": "Timotejvägen 7",
+    "p": 2695000,
+    "m2": 171,
+    "r": 6,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-3rum-Ostra-Fjarestadsvagen-127-Vallakra-Helsingborg-kommun-6020951",
+    "a": "Östra Fjärestadsvägen 127",
+    "p": 2495000,
+    "m2": 130,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Odensala-Ostersund-kommun-6018379",
+    "a": "Underhand",
+    "p": 3950000,
+    "m2": 122,
+    "r": 6,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Boke-111-Boke-Torsas-kommun-6017387",
+    "a": "Böke 111",
+    "p": 1995000,
+    "m2": 64,
+    "r": 6,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-8rum-Grasuddsvagen-39-Soderhamn-Soderhamn-kommun-6020647",
+    "a": "Gräsuddsvägen 39",
+    "p": 2795000,
+    "m2": 51,
+    "r": 8,
     "vI": 80,
     "sI": 95,
     "lI": 5
