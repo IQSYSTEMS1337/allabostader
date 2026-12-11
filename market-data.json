@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "1 495 000 KR",
-    "p": 1495000,
+    "a": "645 000 KR",
+    "p": 645000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -182598,6 +182598,146 @@
     "p": 2795000,
     "m2": 51,
     "r": 8,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/bjornvagen-18/",
+    "a": "SKELLEFTEÅ",
+    "p": 3295000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Langrorsgatan-15-Sandarne-Soderhamn-kommun-6020919",
+    "a": "Långrörsgatan 15",
+    "p": 1690000,
+    "m2": 101,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Hishult-Laholm-kommun-6020490",
+    "a": "Underhand",
+    "p": 1195000,
+    "m2": 50,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Fritidshus-3rum-Mellbystrand-Laholm-kommun-6019816",
+    "a": "Underhand",
+    "p": 1995000,
+    "m2": 100,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Bulltofta-Friluftsstad-Malmo-kommun-6021025",
+    "a": "Underhand",
+    "p": 1795000,
+    "m2": 53,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-5rum-Sankt-Eriksgatan-86-Vasastan-Stockholm-kommun-6016428",
+    "a": "Sankt Eriksgatan 86",
+    "p": 14000000,
+    "m2": 151,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Flatas-Goteborg-kommun-6006681",
+    "a": "Underhand",
+    "p": 2950000,
+    "m2": 70,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Skogangsvagen-31N-Bromstensstaden-Stockholm-kommun-6018872",
+    "a": "Skogängsvägen 31N",
+    "p": 1890000,
+    "m2": 51,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Skogangsvagen-31D-Bromstensstaden-Stockholm-kommun-6018874",
+    "a": "Skogängsvägen 31D",
+    "p": 2390000,
+    "m2": 51,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Kilian-Zollsgatan-9B-Ribersborg-Malmo-kommun-6020786",
+    "a": "Underhand",
+    "p": 1495000,
+    "m2": 28,
+    "r": 1,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Asa-Kungsbacka-kommun-6018064",
+    "a": "Underhand",
+    "p": 7500000,
+    "m2": 117,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Tollareslingan-3-Tollare-Nacka-kommun-6020868",
+    "a": "Tollareslingan 3",
+    "p": 4995000,
+    "m2": 102,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Gotaforsvagen-17-Stureby-Stockholm-kommun-6020519",
+    "a": "Götaforsvägen 17",
+    "p": 2495000,
+    "m2": 55,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Eriksberg-Goteborg-kommun-6020311",
+    "a": "Underhand",
+    "p": 5980000,
+    "m2": 76,
+    "r": 2,
     "vI": 80,
     "sI": 95,
     "lI": 5
