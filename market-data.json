@@ -182741,5 +182741,45 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/bremerlyckan/vegagatan-7/",
+    "a": "BREMERLYCKAN, KALMAR",
+    "p": 4950000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/fredriksskans/ronny-nilssons-gata-43/",
+    "a": "FREDRIKSSKANS, KALMAR",
+    "p": 3350000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-5rum-Ovre-Husargatan-21-Linne-Goteborg-kommun-6020331",
+    "a": "Övre Husargatan 21",
+    "p": 11900000,
+    "m2": 144,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Dockan-Malmo-kommun-6020304",
+    "a": "Underhand",
+    "p": 5195000,
+    "m2": 91,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
   }
 ]
