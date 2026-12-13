@@ -182781,5 +182781,25 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2.5rum-Brittasavagen-12C-Horvik-Solvesborg-kommun-6021091",
+    "a": "Brittåsavägen 12C",
+    "p": 850000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Laholm-Laholm-kommun-6017245",
+    "a": "Underhand",
+    "p": 2395000,
+    "m2": 182,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
   }
 ]
