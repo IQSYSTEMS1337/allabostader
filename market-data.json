@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "645 000 KR",
-    "p": 645000,
+    "a": "1 295 000 KR",
+    "p": 1295000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -168815,7 +168815,7 @@
   {
     "u": "https://sofu.se/projekt",
     "a": "SÖDRA KROPPKÄRR, KARLSTAD",
-    "p": 3595000,
+    "p": 3795000,
     "m2": 0,
     "r": 5,
     "vI": 50,
@@ -182798,6 +182798,156 @@
     "p": 2395000,
     "m2": 182,
     "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/karlstad/tullholmsviken/konditorigatan-21/",
+    "a": "TULLHOLMSVIKEN, KARLSTAD",
+    "p": 3995000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Lilla-Strandgatan-5-202-Helsingborg-Helsingborg-kommun-6020625",
+    "a": "Lilla Strandgatan 5, 202",
+    "p": 600000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Kungshojd-Goteborg-kommun-5995726",
+    "a": "Underhand",
+    "p": 11000000,
+    "m2": 118,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Partille-Partille-kommun-6020915",
+    "a": "Underhand",
+    "p": 3000000,
+    "m2": 77,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Alvgatan-2A-Kvissleby-Sundsvall-kommun-6020826",
+    "a": "Älvgatan 2A",
+    "p": 975000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1.5rum-Kubikenborgsgatan-15C-Skonsmon-Sundsvall-kommun-6020774",
+    "a": "Kubikenborgsgatan 15C",
+    "p": 575000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Kaveros-Goteborg-kommun-6005484",
+    "a": "Underhand",
+    "p": 1350000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Russvagen-7-Bergsaker-Sundsvall-kommun-6020876",
+    "a": "Russvägen 7",
+    "p": 2950000,
+    "m2": 160,
+    "r": 6,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Runstensvagen-43-Granlo-Sundsvall-kommun-6020816",
+    "a": "Runstensvägen 43",
+    "p": 2300000,
+    "m2": 35,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Ruddalen-Goteborg-kommun-6017221",
+    "a": "Underhand",
+    "p": 1290000,
+    "m2": 31,
+    "r": 1,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Tivolivagen-28-Haga-Sundsvall-kommun-6020817",
+    "a": "Tivolivägen 28",
+    "p": 2200000,
+    "m2": 99,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Tallrotsgatan-17-Haga-Sundsvall-kommun-6020819",
+    "a": "Tallrotsgatan 17",
+    "p": 1495000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Tallvagen-9A-Bredsand-Sundsvall-kommun-6020820",
+    "a": "Tallvägen 9A",
+    "p": 300000,
+    "m2": 38,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Natvagen-18-Juniskar-Sundsvall-kommun-6020818",
+    "a": "Nätvägen 18",
+    "p": 3800000,
+    "m2": 130,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Rorgatan-44-Sodermalm-Sundsvall-kommun-6021119",
+    "a": "Rörgatan 44",
+    "p": 2650000,
+    "m2": 83,
+    "r": 4,
     "vI": 80,
     "sI": 95,
     "lI": 5
