@@ -183101,5 +183101,65 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/vastervik/loftahammar/overtorp-2/",
+    "a": "LOFTAHAMMAR, VÄSTERVIK",
+    "p": 3195000,
+    "m2": 0,
+    "r": 6,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Taberg-Jonkoping-kommun-6020888",
+    "a": "Underhand",
+    "p": 3195000,
+    "m2": 33,
+    "r": 6,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Radhus-5rum-Skogsbrantsvagen-62A-Svartinge-Norrkoping-kommun-6021077",
+    "a": "Skogsbrantsvägen 62A",
+    "p": 4795000,
+    "m2": 146,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Byalvsvagen-35D-Bagarmossen-Stockholm-kommun-6021223",
+    "a": "Byälvsvägen 35D",
+    "p": 3495000,
+    "m2": 56,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Simrishamn-Simrishamn-kommun-6000734",
+    "a": "Underhand",
+    "p": 2980000,
+    "m2": 30,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Karlastaden-Goteborg-kommun-6020170",
+    "a": "Underhand",
+    "p": 2750000,
+    "m2": 48,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
   }
 ]
