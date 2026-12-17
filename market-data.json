@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "645 000 KR",
-    "p": 645000,
+    "a": "1 295 000 KR",
+    "p": 1295000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -183158,6 +183158,86 @@
     "p": 2750000,
     "m2": 48,
     "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/skalby/skraddaretorpsvagen-19b/",
+    "a": "SKÄLBY , KALMAR",
+    "p": 750000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/karlstad/inre-hamn/kanikenasbanken-10c/",
+    "a": "INRE HAMN, KARLSTAD",
+    "p": 2495000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Kommersiellt-Blasingehagevagen-5624-Stidsvig-Klippan-kommun-6020299",
+    "a": "Bläsingehagevägen 5624",
+    "p": 3595000,
+    "m2": 92,
+    "r": 0,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Gard-Orrviken-Ostersund-kommun-6020081",
+    "a": "Underhand",
+    "p": 3550000,
+    "m2": 0,
+    "r": 0,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Kopmangatan-19-Soderhamn-Soderhamn-kommun-6021336",
+    "a": "Köpmangatan 19",
+    "p": 450000,
+    "m2": 28,
+    "r": 1,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Ovre-Vasastaden-Goteborg-kommun-5996661",
+    "a": "Underhand",
+    "p": 2690000,
+    "m2": 31,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Annedal-Vasastaden-Goteborg-kommun-6020411",
+    "a": "Underhand",
+    "p": 3800000,
+    "m2": 38,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Linne-Goteborg-kommun-6010952",
+    "a": "Underhand",
+    "p": 7950000,
+    "m2": 103,
+    "r": 3,
     "vI": 80,
     "sI": 95,
     "lI": 5
