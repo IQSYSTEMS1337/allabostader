@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "1 295 000 KR",
-    "p": 1295000,
+    "a": "2 495 000 KR",
+    "p": 2495000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -179255,7 +179255,7 @@
   {
     "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/djurangen/lybecksvagen-11b/",
     "a": "DJURÄNGEN, KALMAR",
-    "p": 975000,
+    "p": 895000,
     "m2": 0,
     "r": 2,
     "vI": 50,
@@ -183239,6 +183239,36 @@
     "m2": 103,
     "r": 3,
     "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Vastergatan-40-Tomelilla-Tomelilla-kommun-6021222",
+    "a": "Västergatan 40",
+    "p": 525000,
+    "m2": 57,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Nalden-Krokom-kommun-6020098",
+    "a": "Underhand",
+    "p": 3900000,
+    "m2": 117,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Froson-Ostersund-kommun-6020077",
+    "a": "Underhand",
+    "p": 2450000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
     "sI": 95,
     "lI": 5
   }
