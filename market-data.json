@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "2 495 000 KR",
-    "p": 2495000,
+    "a": "595 000 KR",
+    "p": 595000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -168815,9 +168815,9 @@
   {
     "u": "https://sofu.se/projekt",
     "a": "SÖDRA KROPPKÄRR, KARLSTAD",
-    "p": 3795000,
+    "p": 5075000,
     "m2": 0,
-    "r": 5,
+    "r": 6,
     "vI": 50,
     "sI": 95,
     "lI": 5
@@ -183269,6 +183269,116 @@
     "m2": 0,
     "r": 4,
     "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/centrum/norra-esplanaden-28c/",
+    "a": "CENTRUM, VÄXJÖ",
+    "p": 1295000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/karlstad/vaxnas/stenhagsgatan-10d/",
+    "a": "VÅXNÄS, KARLSTAD",
+    "p": 895000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/karlstad/bergvik/frykmans-vag-33b/",
+    "a": "BERGVIK, KARLSTAD",
+    "p": 2995000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/myntgatan-3e2/",
+    "a": "SKELLEFTEÅ",
+    "p": 895000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/dirigentvagen-50/",
+    "a": "SKELLEFTEÅ",
+    "p": 950000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/mattsund/mattsund-1114-1115/",
+    "a": "MÅTTSUND, LULEÅ",
+    "p": 15595000,
+    "m2": 0,
+    "r": 0,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Lerum-Lerum-kommun-6019631",
+    "a": "Underhand",
+    "p": 4495000,
+    "m2": 111,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2.5rum-Sveavagen-117A-Vasastan-Stockholm-kommun-6020990",
+    "a": "Sveavägen 117A",
+    "p": 7495000,
+    "m2": 61,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Hyllie-Malmo-kommun-6011656",
+    "a": "Underhand",
+    "p": 1995000,
+    "m2": 47,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Nevishog-Staffanstorp-kommun-6015128",
+    "a": "Underhand",
+    "p": 2495000,
+    "m2": 116,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-3rum-Kyrkheddinge-Staffanstorp-kommun-6017107",
+    "a": "Underhand",
+    "p": 2995000,
+    "m2": 77,
+    "r": 3,
+    "vI": 80,
     "sI": 95,
     "lI": 5
   }
