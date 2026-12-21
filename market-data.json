@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "595 000 KR",
-    "p": 595000,
+    "a": "395 000 KR",
+    "p": 395000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -183418,6 +183418,86 @@
     "p": 4190000,
     "m2": 63,
     "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/langaror/ekesasvagen-55/",
+    "a": "LÅNGARÖR, VÄXJÖ",
+    "p": 2295000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/alvesta/lonashult/lonashultsvagen-38/",
+    "a": "LÖNASHULT, ALVESTA",
+    "p": 1200000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/kristinehamn/centrum/kungsgatan-54b/",
+    "a": "CENTRUM, KRISTINEHAMN",
+    "p": 250000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Aby-Molndal-kommun-6021166",
+    "a": "Underhand",
+    "p": 2795000,
+    "m2": 75,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-Blasingehagevagen-5624A-Stidsvig-Klippan-kommun-6021493",
+    "a": "Bläsingehagevägen 5624A",
+    "p": 3595000,
+    "m2": 360,
+    "r": 0,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Hammerdal-Stromsund-kommun-6020573",
+    "a": "Underhand",
+    "p": 775000,
+    "m2": 110,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Norra-Trelleborg-Trelleborg-kommun-6021111",
+    "a": "Underhand",
+    "p": 2695000,
+    "m2": 92,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Radhus-4rum-Bollebygd-Bollebygd-kommun-6021104",
+    "a": "Underhand",
+    "p": 2695000,
+    "m2": 100,
+    "r": 4,
     "vI": 80,
     "sI": 95,
     "lI": 5
