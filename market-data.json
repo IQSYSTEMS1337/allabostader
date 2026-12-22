@@ -77734,8 +77734,8 @@
     "lI": 5
   },
   {
-    "a": "395 000 KR",
-    "p": 395000,
+    "a": "645 000 KR",
+    "p": 645000,
     "m2": 0,
     "r": 0,
     "vI": 50,
@@ -180925,7 +180925,7 @@
   {
     "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/oster/ostregardsgatan-26c/",
     "a": "ÖSTER, VÄXJÖ",
-    "p": 1350000,
+    "p": 1295000,
     "m2": 0,
     "r": 1,
     "vI": 50,
@@ -183498,6 +183498,96 @@
     "p": 2695000,
     "m2": 100,
     "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/oster/alpgatan-319/",
+    "a": "ÖSTER, VÄXJÖ",
+    "p": 2795000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/svartostaden/laxgatan-19c/",
+    "a": "SVARTÖSTADEN, LULEÅ",
+    "p": 1995000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/mjolkudden/mjolkuddsvagen-452/",
+    "a": "MJÖLKUDDEN, LULEÅ",
+    "p": 1795000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/norrbottens-lan/lulea/centrum-varvet/residensgatan-6-d/",
+    "a": "CENTRUM / VARVET, LULEÅ",
+    "p": 1895000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Dockan-Malmo-kommun-6020212",
+    "a": "Underhand",
+    "p": 7495000,
+    "m2": 93,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-10rum-Sjobo-Sjobo-kommun-6020675",
+    "a": "Underhand",
+    "p": 3195000,
+    "m2": 130,
+    "r": 10,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Finalgatan-15B-Arenaparken-Lund-kommun-5999973",
+    "a": "Finalgatan 15B",
+    "p": 1995000,
+    "m2": 33,
+    "r": 1,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Limhamn-On-Malmo-kommun-6021370",
+    "a": "Underhand",
+    "p": 2995000,
+    "m2": 84,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Parternas-grand-15-Norra-Faladen-Lund-kommun-6007942",
+    "a": "Parternas gränd 15",
+    "p": 1650000,
+    "m2": 47,
+    "r": 2,
     "vI": 80,
     "sI": 95,
     "lI": 5
