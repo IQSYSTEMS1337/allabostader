@@ -183591,5 +183591,125 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/stojby/stojby-majgarda-1/",
+    "a": "JBY, VÄXJÖ",
+    "p": 5995000,
+    "m2": 0,
+    "r": 0,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/ojaby/lillangsvagen-3/",
+    "a": "ÖJABY, VÄXJÖ",
+    "p": 3250000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/berga/sagovagen-3/",
+    "a": "BERGA, KALMAR",
+    "p": 1095000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Transistorgatan-23-Jarnbrott-Goteborg-kommun-6020657",
+    "a": "Transirgatan 23",
+    "p": 3895000,
+    "m2": 82,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Simremarken-Trelleborg-kommun-6016058",
+    "a": "Underhand",
+    "p": 4150000,
+    "m2": 130,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Propsvagen-4-Ljusne-Soderhamn-kommun-6018777",
+    "a": "Propsvägen 4",
+    "p": 275000,
+    "m2": 110,
+    "r": 5,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Gamlestaden-Goteborg-kommun-6020635",
+    "a": "Underhand",
+    "p": 2350000,
+    "m2": 49,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Vaster-Trelleborg-kommun-6021308",
+    "a": "Underhand",
+    "p": 1895000,
+    "m2": 75,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Hallasvangen-Trelleborg-kommun-6021221",
+    "a": "Underhand",
+    "p": 895000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Centrala-Trelleborg-Trelleborg-kommun-6021141",
+    "a": "Underhand",
+    "p": 1200000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Furulund-Partille-kommun-6019030",
+    "a": "Underhand",
+    "p": 2250000,
+    "m2": 81,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Abraham-Backgatan-13B-Soderhamn-Soderhamn-kommun-6019644",
+    "a": "Abraham Bäckgatan 13B",
+    "p": 275000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
   }
 ]
