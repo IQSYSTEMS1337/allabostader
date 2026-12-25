@@ -183741,5 +183741,35 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/varmlands-lan/kil/mon/klovervagen-20/",
+    "a": "MON, KIL",
+    "p": 1495000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-RorsjostadenCity-Malmo-kommun-6021224",
+    "a": "Underhand",
+    "p": 5295000,
+    "m2": 110,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Parhus-8rum-Abbekas-Skurup-kommun-6014825",
+    "a": "Underhand",
+    "p": 6850000,
+    "m2": 20,
+    "r": 8,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
   }
 ]
