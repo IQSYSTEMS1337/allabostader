@@ -183771,5 +183771,95 @@
     "vI": 50,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/sodra-omradet/stathallaregatan-36a/",
+    "a": "SÖDRA OMRÅDET, KALMAR",
+    "p": 850000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/morbylanga/farjestaden/tommy-eliassons-vag-12b/",
+    "a": "FÄRJESTADEN, MÖRBYLÅNGA",
+    "p": 1990000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/ljusstaden/alice-babs-gata-46l/",
+    "a": "LJUSSTADEN, KALMAR",
+    "p": 1895000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/berga/runvagen-11d/",
+    "a": "BERGA, KALMAR",
+    "p": 730000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/funkabo/riddaregatan-7c/",
+    "a": "FUNKABO, KALMAR",
+    "p": 850000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Gibraltargatan-102-Johanneberg-Goteborg-kommun-6018936",
+    "a": "Gibraltargatan 102",
+    "p": 2995000,
+    "m2": 72,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-7rum-Everod-Tomelilla-kommun-6020157",
+    "a": "Underhand",
+    "p": 3450000,
+    "m2": 17,
+    "r": 7,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Repslagaregatan-8-Gamla-Stan-Simrishamn-kommun-6021419",
+    "a": "Repslagaregatan 8",
+    "p": 3250000,
+    "m2": 19,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Artillerigatan-32-Gamlestaden-Goteborg-kommun-6020635",
+    "a": "Artillerigatan 32",
+    "p": 2350000,
+    "m2": 49,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
   }
 ]
