@@ -183861,5 +183861,55 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Torvhogs-garde-4-Olofstorp-Goteborg-kommun-6020840",
+    "a": "Torvhögs gärde 4",
+    "p": 4295000,
+    "m2": 25,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-Svankalleliden-11-Gerrebacka-Goteborg-kommun-6018548",
+    "a": "Svankälleliden 11",
+    "p": 3500000,
+    "m2": 50,
+    "r": 0,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Traringen-2-Bjorkekarr-Goteborg-kommun-6019525",
+    "a": "Träringen 2",
+    "p": 2350000,
+    "m2": 53,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Bromeliusgatan-14D-Munkeback-Goteborg-kommun-6003347",
+    "a": "meliusgatan 14D",
+    "p": 2195000,
+    "m2": 50,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-8rum-Vinkelgatan-6-Hagaby-Orebro-kommun-5999107",
+    "a": "Vinkelgatan 6",
+    "p": 6895000,
+    "m2": 64,
+    "r": 8,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
   }
 ]
