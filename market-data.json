@@ -178645,7 +178645,7 @@
   {
     "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/vassmolosahagby/lansmansvagen-9/",
     "a": "VASSMOLÖSA/HAGBY, KALMAR",
-    "p": 3150000,
+    "p": 2995000,
     "m2": 0,
     "r": 6,
     "vI": 50,
@@ -183909,6 +183909,136 @@
     "m2": 64,
     "r": 8,
     "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/langaror/ekesasvagen-1/",
+    "a": "LÅNGARÖR, VÄXJÖ",
+    "p": 2095000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/soder/sodra-jarnvagsgatan-4n/",
+    "a": "SÖDER, VÄXJÖ",
+    "p": 1695000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/lunavagen-10/",
+    "a": "KALMAR",
+    "p": 3495000,
+    "m2": 0,
+    "r": 0,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/skalby/jacob-smalannings-gata-14b/",
+    "a": "SKÄLBY , KALMAR",
+    "p": 1895000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/jagarvagen-42/",
+    "a": "SKELLEFTEÅ",
+    "p": 4895000,
+    "m2": 0,
+    "r": 6,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/sunnana/lovstigen-10/",
+    "a": "SUNNANÅ, SKELLEFTEÅ",
+    "p": 3795000,
+    "m2": 0,
+    "r": 5,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Nordostpassagen-55-Linne-Goteborg-kommun-6020746",
+    "a": "Nordostpassagen 55",
+    "p": 2195000,
+    "m2": 30,
+    "r": 1,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Stensatra-Sandviken-kommun-6021459",
+    "a": "Underhand",
+    "p": 2495000,
+    "m2": 64,
+    "r": 6,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Paradisgatan-27O-Gamla-Masthugget-Goteborg-kommun-6020485",
+    "a": "Paradisgatan 27O",
+    "p": 2990000,
+    "m2": 44,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Solvevagen-50-Solve-Solvesborg-kommun-6021825",
+    "a": "Sölvevägen 50",
+    "p": 1650000,
+    "m2": 131,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Alekarrsvagen-6B-Kivik-Simrishamn-kommun-6020793",
+    "a": "Alekärrsvägen 6B",
+    "p": 1050000,
+    "m2": 52,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Vendelsfridsgatan-4B-Lorensborg-Malmo-kommun-6020089",
+    "a": "Vendelsfridsgatan 4B",
+    "p": 1250000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-5rum-Guldsmedsgatan-22-Ekeback-Goteborg-kommun-6000671",
+    "a": "Guldsmedsgatan 22",
+    "p": 9275000,
+    "m2": 123,
+    "r": 5,
+    "vI": 80,
     "sI": 95,
     "lI": 5
   }
