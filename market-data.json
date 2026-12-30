@@ -184221,5 +184221,195 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kronobergs-lan/vaxjo/ostra-lugnet/neptunusvagen-19/",
+    "a": "ÖSTRA LUGNET, VÄXJÖ",
+    "p": 5500000,
+    "m2": 0,
+    "r": 7,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/lindo/borgmastaregatan-3a/",
+    "a": "LINDÖ, KALMAR",
+    "p": 1295000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/kvarnholmen/norra-langgatan-71/",
+    "a": "KVARNHOLMEN, KALMAR",
+    "p": 3400000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/torsgatan-17c4/",
+    "a": "SKELLEFTEÅ",
+    "p": 1250000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/myntgatan-3b/",
+    "a": "SKELLEFTEÅ",
+    "p": 750000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/bjassviken/bjassviken-110/",
+    "a": "BJÄSSVIKEN, SKELLEFTEÅ",
+    "p": 7500000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Torvmossevagen-4-Kivik-Simrishamn-kommun-6021728",
+    "a": "Torvmossevägen 4",
+    "p": 1695000,
+    "m2": 63,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Carl-Larssonsgatan-5D-OrgryteKarralund-Goteborg-kommun-6019789",
+    "a": "Carl Larssonsgatan 5D",
+    "p": 1990000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Norralagatan-9B-Soderhamn-Soderhamn-kommun-6021899",
+    "a": "Norralagatan 9B",
+    "p": 495000,
+    "m2": 60,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-6rum-Kiviks-stora-vag-33-Kivik-Simrishamn-kommun-6021804",
+    "a": "Kiviks ra väg 33",
+    "p": 3250000,
+    "m2": 124,
+    "r": 6,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Nyproduktion-4rum-Jarlabergsvagen-20-Jarlaberg-Nacka-kommun-6021911",
+    "a": "Jarlabergsvägen 20",
+    "p": 6350000,
+    "m2": 92,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Fyrvapplingsvagen-6-Finsta-Sundsvall-kommun-6021334",
+    "a": "Fyrväpplingsvägen 6",
+    "p": 350000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Lunden-Goteborg-kommun-6016533",
+    "a": "Underhand",
+    "p": 2695000,
+    "m2": 37,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Ellstorp-Malmo-kommun-6021129",
+    "a": "Underhand",
+    "p": 1450000,
+    "m2": 45,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Ladugardsangen-Orebro-kommun-6020553",
+    "a": "Underhand",
+    "p": 1200000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-Torsvik-Lidingo-kommun-6019515",
+    "a": "Underhand",
+    "p": 7950000,
+    "m2": 94,
+    "r": 0,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Kommersiellt-Langasvagen-6A-Glommen-Falkenberg-kommun-6013003",
+    "a": "Långåsvägen 6A",
+    "p": 6990000,
+    "m2": 315,
+    "r": 0,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Kedjehus-6rum-Oxforan-14-Lyckhem-Goteborg-kommun-6018904",
+    "a": "Oxforan 14",
+    "p": 7990000,
+    "m2": 150,
+    "r": 6,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Norra-Liden-4-Kungshojd-Goteborg-kommun-6014510",
+    "a": "Norra Liden 4",
+    "p": 7495000,
+    "m2": 116,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
   }
 ]
