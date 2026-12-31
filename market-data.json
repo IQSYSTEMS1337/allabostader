@@ -184411,5 +184411,165 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/kalmar-lan/kalmar/fredriksskans/ravspelstorget-12/",
+    "a": "FREDRIKSSKANS, KALMAR",
+    "p": 5950000,
+    "m2": 0,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/storakersgatan-63/",
+    "a": "SKELLEFTEÅ",
+    "p": 1050000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/vanskapsgatan-93/",
+    "a": "SKELLEFTEÅ",
+    "p": 1095000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.bjurfors.se/sv/tillsalu/vasterbottens-lan/skelleftea/kankberg-50/",
+    "a": "SKELLEFTEÅ",
+    "p": 795000,
+    "m2": 0,
+    "r": 0,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Bagaregarden-Goteborg-kommun-6015631",
+    "a": "Underhand",
+    "p": 3950000,
+    "m2": 0,
+    "r": 3,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-3rum-Idrottsvagen-11-Holo-Sodertalje-kommun-6021897",
+    "a": "Idrottsvägen 11",
+    "p": 2895000,
+    "m2": 49,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Olivedalsgatan-8-Linne-Goteborg-kommun-6021063",
+    "a": "Olialsgatan 8",
+    "p": 4695000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Norrlidsvagen-56-Norrliden-Kalmar-kommun-6021355",
+    "a": "Norrlidsvägen 56",
+    "p": 690000,
+    "m2": 0,
+    "r": 2,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-3rum-Lonnstigen-3-Timmernabben-Monsteras-kommun-6019589",
+    "a": "Lönnstigen 3",
+    "p": 1450000,
+    "m2": 20,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-7rum-Almby-Orebro-kommun-6021108",
+    "a": "Underhand",
+    "p": 6595000,
+    "m2": 690,
+    "r": 7,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Eslov-Eslov-kommun-6021058",
+    "a": "Underhand",
+    "p": 1450000,
+    "m2": 55,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Sagverksvagen-37-Igelsta-Sodertalje-kommun-6020191",
+    "a": "Sågverksvägen 37",
+    "p": 2150000,
+    "m2": 41,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Flottbrovagen-23-Stora-Essingen-Stockholm-kommun-6021658",
+    "a": "Flottvägen 23",
+    "p": 7495000,
+    "m2": 24,
+    "r": 4,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-4rum-Sorbyangen-Orebro-kommun-6021305",
+    "a": "Underhand",
+    "p": 2795000,
+    "m2": 94,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-2rum-Svangrumsgatan-30-Flatas-Goteborg-kommun-6014047",
+    "a": "Svängrumsgatan 30",
+    "p": 1990000,
+    "m2": 63,
+    "r": 2,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-3rum-Lybecksvagen-3A-Djurangen-Kalmar-kommun-2790972",
+    "a": "Lybecksvägen 3A",
+    "p": 1195000,
+    "m2": 80,
+    "r": 3,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
   }
 ]
