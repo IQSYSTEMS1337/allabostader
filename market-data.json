@@ -184571,5 +184571,35 @@
     "vI": 80,
     "sI": 95,
     "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-City-Malmo-kommun-5975550",
+    "a": "Underhand",
+    "p": 1995000,
+    "m2": 40,
+    "r": 1,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Villa-4rum-Munkagard-630-Ysby-Laholm-kommun-6021688",
+    "a": "Munkagård 630",
+    "p": 1150000,
+    "m2": 110,
+    "r": 4,
+    "vI": 80,
+    "sI": 95,
+    "lI": 5
+  },
+  {
+    "u": "https://www.erikolsson.se/homes/Lagenhet-1rum-Bangatan-54-Majorna-Goteborg-kommun-6021910",
+    "a": "Bangatan 54",
+    "p": 2595000,
+    "m2": 0,
+    "r": 1,
+    "vI": 50,
+    "sI": 95,
+    "lI": 5
   }
 ]
