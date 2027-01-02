@@ -1,152 +1,1293 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sv">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Allabostäder | OMEGA V61</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-    <style>
-        :root { --gold: #c2995b; --gold-bright: #e6b16e; --black: #000000; --card-bg: #080808; --text: #ffffff; --green: #00ff64; }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { background: var(--black); color: var(--text); font-family: 'Inter', sans-serif; }
-        
-        header { padding: 80px 20px; text-align: center; background: radial-gradient(circle, rgba(194, 153, 91, 0.12) 0%, rgba(0,0,0,1) 80%); border-bottom: 1px solid rgba(194, 153, 91, 0.2); }
-        .logo-wrapper { height: 260px; display: flex; justify-content: center; align-items: center; }
-        #main-logo { max-height: 100%; filter: drop-shadow(0 0 40px rgba(194, 153, 91, 0.6)); }
-
-        #error-banner { display: none; background: #500; color: #fff; padding: 20px; text-align: center; font-weight: 800; border-bottom: 2px solid #f00; font-family: monospace; }
-
-        .intel-nav { background: #050505; padding: 25px; position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid #111; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
-        .intel-nav input, .intel-nav select { background: #000; border: 2px solid var(--gold); color: #fff; padding: 15px 25px; border-radius: 12px; font-weight: 800; font-size: 1rem; outline: none; }
-
-        #empire-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(450px, 1fr)); gap: 50px; padding: 60px; max-width: 2000px; margin: 0 auto; }
-
-        .card { background: var(--card-bg); border-radius: 30px; border: 1px solid #151515; overflow: hidden; transition: 0.5s cubic-bezier(0.16, 1, 0.3, 1); cursor: pointer; }
-        .card:hover { transform: translateY(-20px); border-color: var(--gold); box-shadow: 0 40px 80px rgba(0,0,0,0.9); }
-        .map-view { height: 320px; background-size: cover; background-position: center; background-color: #0c0c0c; border-bottom: 3px solid #000; }
-        .card-content { padding: 40px; }
-        .price { font-family: 'Playfair Display', serif; font-size: 3.2rem; color: var(--gold); font-weight: 900; margin-bottom: 5px; }
-        .address { font-size: 1.6rem; font-weight: 800; margin-bottom: 10px; color: #fff; }
-        .specs { color: #666; font-size: 0.9rem; font-weight: 900; letter-spacing: 2px; margin-bottom: 25px; }
-        .specs span { color: var(--gold-bright); }
-
-        .metrics-vault { background: #000; padding: 25px; border-radius: 20px; border: 1px solid #111; }
-        .m-row { display: flex; align-items: center; gap: 15px; margin-bottom: 15px; font-size: 0.75rem; font-weight: 900; letter-spacing: 1px; }
-        .bar-bg { flex: 1; height: 8px; background: #151515; border-radius: 4px; overflow: hidden; }
-        .bar-fill { height: 100%; background: linear-gradient(90deg, var(--gold), var(--green)); }
-    </style>
-</head>
-<body>
-
-<header>
-    <div class="logo-wrapper">
-        <img src="logo.jpg" id="main-logo" onerror="this.onerror=null; this.src='logo.png';">
-    </div>
-</header>
-
-<div id="error-banner"></div>
-
-<div class="intel-nav">
-    <input type="text" id="search" placeholder="Infiltrera adress...">
-    <select id="filter-rooms"><option value="0">ALLA RUM</option><option value="3">3+ RUM</option></select>
-    <select id="filter-price"><option value="999">OBEGRÄNSAT</option><option value="10">UNDER 10M</option></select>
-</div>
-
-<div id="empire-grid"></div>
-
-<script>
-    // Din extraherade API-nyckel är nu permanent integrerad.
-    const API_KEY = 'AIzaSyBdYJrPg9-q7OQW7A8hW_RH46aHOjRPNJU'; 
-
-    async function masterInit() {
-        const grid = document.getElementById('empire-grid');
-        const errorBanner = document.getElementById('error-banner');
-        
-        const fallbackData = [{
-            u: "https://www.hemnet.se", a: "EMPIRE BOLEVARD 1 (TEST-DATA)", 
-            p: 25000000, m2: 250, r: 8, vI: 99, sI: 95, lI: 100
-        }];
-
-        const drawGrid = (data) => {
-            grid.innerHTML = "";
-            let itemsRendered = 0;
-
-            data.forEach(i => {
-                if (!i || typeof i !== 'object') return; 
-
-                try {
-                    const rawAddr = i.a || i.address || i.gata || "";
-                    if (rawAddr.length < 2) return; 
-
-                    const cleanA = rawAddr.replace(/ALPHA_HN|IDAG|NYHET|BRO|VED|STO|GBG/gi, '').trim();
-                    const mapUrl = `https://maps.googleapis.com/maps/api/staticmap?center=${encodeURIComponent(cleanA + ', Sverige')}&zoom=18&size=600x400&maptype=satellite&key=${API_KEY}`;
-                    const price = i.p || i.price || 0;
-                    const m2 = i.m2 || i.area || 0;
-                    const r = i.r || i.rooms || 0;
-                    const vI = i.vI || i.vIndex || 0;
-                    const sI = i.sI || i.sIndex || 0;
-                    const lI = i.lI || i.lIndex || 0;
-                    const sqmPrice = (price && m2) ? Math.round(price / m2) : 0;
-
-                    grid.innerHTML += `
-                        <div class="card" onclick="window.open('${i.u || i.url || '#'}')">
-                            <div class="map-view" style="background-image: url('${mapUrl}')"></div>
-                            <div class="card-content">
-                                <div class="price">${price.toLocaleString('sv-SE')} kr</div>
-                                <div class="address">${cleanA}</div>
-                                <div class="specs">
-                                    <span>${r}</span> RUM | <span>${m2}</span> M² | <span>${sqmPrice.toLocaleString('sv-SE')}</span> KR/M²
-                                </div>
-                                <div class="metrics-vault">
-                                    <div class="m-row"><span>V-INDEX (FYND)</span><div class="bar-bg"><div class="bar-fill" style="width:${vI}%"></div></div><span>${vI}%</span></div>
-                                    <div class="m-row"><span>S-INDEX (RISK)</span><div class="bar-bg"><div class="bar-fill" style="width:${sI}%"></div></div><span>${sI}%</span></div>
-                                    <div class="m-row"><span>L-INDEX (LYX)</span><div class="bar-bg"><div class="bar-fill" style="width:${lI}%"></div></div><span>${lI}%</span></div>
-                                </div>
-                            </div>
-                        </div>
-                    `;
-                    itemsRendered++;
-                } catch (err) {
-                    console.log("Ignorerar defekt rad i valvet.");
-                }
-            });
-            return itemsRendered;
-        };
-
-        try {
-            const res = await fetch('market-data.json?t=' + Date.now());
-            if (!res.ok) throw new Error("Kunde inte ansluta till valvet. HTTP: " + res.status);
-            
-            let vault = await res.json();
-            
-            if (!Array.isArray(vault)) {
-                vault = Object.values(vault);
-            }
-            if (vault.length === 0) throw new Error("Valvet är 100% tomt.");
-
-            const successCount = drawGrid(vault);
-            if (successCount === 0) throw new Error("Ingen giltig data kunde tolkas ur valvet.");
-
-            document.querySelectorAll('input, select').forEach(el => el.oninput = () => {
-                const q = document.getElementById('search').value.toLowerCase();
-                const rr = parseInt(document.getElementById('filter-rooms').value);
-                const pp = parseInt(document.getElementById('filter-price').value) * 1000000;
-                
-                drawGrid(vault.filter(v => 
-                    (v.a || "").toLowerCase().includes(q) && 
-                    ((v.r || 0) >= rr || rr === 0) && 
-                    ((v.p || 0) <= pp || pp > 900000000)
-                ));
-            });
-
-        } catch (e) {
-            errorBanner.style.display = "block";
-            errorBanner.innerHTML = "SYSTEMVARNING: " + e.message + "<br>Kör workflowet igen för att hämta ny data.";
-            drawGrid(fallbackData);
-        }
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><meta name="robots" content="noindex" /><title>
+    Alla Bostäder | Sök bostäder
+  </title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      color: #163f36;
+      background: #fbfaf6;
+      font:
+        16px/1.45 Arial,
+        sans-serif;
+    }
+    main,
+    nav {
+      max-width: 1260px;
+      padding: 0 5%;
+      margin: auto;
+    }
+    header {
+      background: white;
+      border-bottom: 1px solid #dedfd8;
+    }
+    nav,
+    .row,
+    .line {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    nav {
+      height: 80px;
+      gap: 26px;
+    }
+    button,
+    a,
+    input,
+    select {
+      font: inherit;
+      color: inherit;
+    }
+    button,
+    a {
+      cursor: pointer;
+      text-decoration: none;
+    }
+    button {
+      border: none;
+      background: none;
+      padding: 9px 0;
+      font-weight: 600;
+    }
+    button:hover,
+    a:hover {
+      color: #936216;
+    }
+    strong {
+      font: bold 26px Georgia;
+      letter-spacing: -1px;
+      margin-right: auto;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    svg {
+      vertical-align: middle;
+    }
+    h1,
+    h2,
+    h3 {
+      font: normal 54px/1.08 Georgia;
+      margin: 0;
+      letter-spacing: -1.6px;
+    }
+    h2 {
+      font-size: 33px;
+      letter-spacing: -0.7px;
+    }
+    h3 {
+      font-size: 25px;
+      letter-spacing: -0.4px;
+    }
+    small,
+    .muted {
+      color: #596d65;
+      font-size: 14px;
+    }
+    .hero {
+      text-align: center;
+      padding: 46px 0 26px;
+    }
+    .hero p {
+      margin: 12px 0 25px;
+    }
+    .line {
+      justify-content: space-between;
+      margin: 20px 0;
+    }
+    .search {
+      padding: 9px;
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 6px 26px #153e3510;
+      border: 1px solid #d6ddd6;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr auto;
+      text-align: left;
+      align-items: center;
+    }
+    label {
+      font-size: 13px;
+      font-weight: bold;
+      display: block;
+      padding: 5px 15px;
+      min-width: 0;
+    }
+    .search label + label {
+      border-left: 1px solid #d6ddd6;
+    }
+    input,
+    select {
+      border: none;
+      width: 100%;
+      padding: 5px 0;
+      background: white;
+      font-size: 16px;
+      font-weight: 400;
+    }
+    .cta,
+    .outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      background: #124c3c;
+      color: white;
+      border-radius: 12px;
+      padding: 15px 23px;
+      font-weight: bold;
+    }
+    .cta:hover {
+      background: #216854;
+      color: white;
+    }
+    .outline,
+    .sort {
+      border: 1px solid #ccd7ce;
+      background: white;
+      color: #163f36;
+      padding: 10px 15px;
+      border-radius: 10px;
+      width: auto;
+    }
+    .tag {
+      font: bold 12px Arial;
+      background: #f7e3b2;
+      padding: 6px 10px;
+      border-radius: 6px;
+      color: #513909;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+    }
+    article {
+      background: white;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #dedfd8;
+      position: relative;
+    }
+    article:hover {
+      box-shadow: 0 8px 26px #19362d12;
+    }
+    .photo {
+      width: 100%;
+      aspect-ratio: 1.55;
+      display: block;
+      object-fit: cover;
+      background: #e6ede7;
+    }
+    .copy {
+      padding: 18px 20px;
+    }
+    .copy p {
+      margin: 5px 0 13px;
+    }
+    .copy b {
+      font-size: 21px;
+    }
+    .copy button {
+      font: inherit;
+      text-align: left;
+      padding: 0;
+      overflow-wrap: anywhere;
+    }
+    .copy button:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+    .save {
+      position: absolute;
+      right: 13px;
+      top: 13px;
+      background: white;
+      border-radius: 50%;
+      width: 41px;
+      height: 41px;
+      padding: 0;
+    }
+    .badge {
+      position: absolute;
+      top: 16px;
+      left: 14px;
+      max-width: 70%;
+      overflow-wrap: anywhere;
+    }
+    .ad {
+      background: #e4ede6;
+      padding: 25px;
+      border-radius: 17px;
+      margin: 26px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .ad h3 {
+      margin: 6px 0;
+    }
+    .ad p {
+      margin: 0;
+    }
+    footer {
+      padding: 24px 0 60px;
+    }
+    dialog {
+      border: none;
+      border-radius: 20px;
+      padding: 30px;
+      width: min(94vw, 560px);
+      color: inherit;
+      overflow-wrap: anywhere;
+    }
+    dialog::backdrop {
+      background: #0d2d26aa;
+    }
+    dialog label {
+      padding: 8px 0;
+    }
+    dialog input {
+      border: 1px solid #ccd7ce;
+      border-radius: 8px;
+      padding: 10px;
+    }
+    dialog .photo {
+      border-radius: 12px;
+      margin: 14px 0;
+    }
+    .close {
+      float: right;
+      font-size: 24px;
+      padding: 0 0 8px 14px;
+    }
+    #result {
+      background: #e4ede6;
+      padding: 16px;
+      border-radius: 10px;
+    }
+    #links a {
+      text-decoration: underline;
+    }
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .search {
+        grid-template-columns: 1fr 1fr;
+      }
+      .search label:first-child {
+        grid-column: span 2;
+      }
+      .search label + label {
+        border: 0;
+      }
+      .search label {
+        border-bottom: 1px solid #eee !important;
+      }
+      nav {
+        gap: 15px;
+      }
+      strong {
+        font-size: 23px;
+      }
+    }
+    @media (max-width: 660px) {
+      nav {
+        height: auto;
+        padding-block: 14px;
+        font-size: 14px;
+        justify-content: space-between;
+      }
+      strong {
+        width: 100%;
+      }
+      h1 {
+        font-size: 39px;
+      }
+      h2 {
+        font-size: 26px;
+      }
+      .hero {
+        padding: 28px 0 10px;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .sort {
+        font-size: 14px;
+        padding: 8px;
+      }
+      .cta {
+        padding: 13px;
+      }
+      dialog {
+        padding: 20px;
+      }
+      .line {
+        gap: 6px;
+      }
+      label {
+        padding: 6px;
+      }
+      .copy {
+        padding: 16px;
+      }
     }
 
-    masterInit();
-</script>
-</body>
+    #external {
+      display: grid;
+      gap: 10px;
+      padding: 20px 0;
+      border-top: 1px solid #d6ddd6;
+    }
+    #external .outline {
+      font-size: 14px;
+    }
+    #map {
+      height: 400px;
+      border-radius: 16px;
+      margin-bottom: 20px;
+    }
+    button:disabled {
+      opacity: 0.5;
+      cursor: default;
+    }
+    .pick {
+      position: relative;
+      z-index: 1;
+      border-top: 1px solid #d6ddd6;
+      width: 100%;
+      font-size: 14px;
+    }
+    .pick[aria-pressed="true"] {
+      background: #e4ede6;
+    }
+    td,
+    th {
+      padding: 9px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    table {
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    @media (min-width: 901px) {
+      .search.web {
+        grid-template-columns: 2fr 1fr auto;
+      }
+    }
+    #compare:not(:disabled) {
+      background: #145642;
+      color: white;
+    }
+    :root {
+      --ink: #113c32;
+      --muted: #51675e;
+    }
+    body {
+      background: #f8f8f4;
+      color: var(--ink);
+    }
+    nav,
+    main {
+      max-width: 1390px;
+      padding-inline: 5%;
+    }
+    nav {
+      height: 76px;
+      font-size: 15px;
+      gap: 24px;
+    }
+    .hero {
+      text-align: left;
+      isolation: isolate;
+      position: relative;
+      padding: 66px 0 0;
+      margin-bottom: 38px;
+    }
+    .hero:before {
+      content: "";
+      position: absolute;
+      inset: 0 calc((100% - 100vw) / 2) 40px;
+      z-index: -1;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(8, 33, 26, 0.84),
+          rgba(8, 33, 26, 0.56) 37%,
+          transparent 80%
+        ),
+        url("images/sommar.webp") center 52% / cover;
+    }
+    body {
+      overflow-x: hidden;
+    }
+    h1 {
+      font-size: clamp(43px, 4.7vw, 72px);
+      line-height: 1.04;
+      color: white;
+      letter-spacing: -0.04em;
+    }
+    .hero #intro {
+      max-width: 460px;
+      margin: 17px 0 42px;
+      font-size: 17px;
+      color: white;
+      line-height: 1.5;
+      text-wrap: pretty;
+    }
+    .search {
+      box-shadow: 0 10px 24px #0f332416;
+      border: 0;
+      padding: 12px;
+    }
+    .search .cta {
+      height: 58px;
+      min-width: 132px;
+    }
+    .search label {
+      padding-inline: 19px;
+      color: #425a50;
+    }
+    .search input,
+    .search select {
+      color: #14382f;
+    }
+    #watch {
+      margin-left: auto;
+    }
+    #external {
+      border: 0;
+      padding: 0 0 22px;
+      gap: 15px;
+    }
+    #external .row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 13px;
+    }
+    #external a.outline {
+      justify-content: flex-start;
+      padding: 21px 17px;
+      border-radius: 14px;
+      box-shadow: 0 3px 6px #19352b04;
+      border-color: #dfe3db;
+      font-size: 16px;
+      gap: 13px;
+    }
+    #external a:hover {
+      border-color: #518674;
+      background: #f3f9f4;
+    }
+    #external a span:last-child {
+      margin-left: auto;
+      font-size: 20px;
+      font-weight: 400;
+    }
+    .sourceIcon {
+      background: #e2eee7;
+      border-radius: 50%;
+      height: 44px;
+      width: 44px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    #external a:nth-child(3n + 2) .sourceIcon {
+      background: #f6eedb;
+    }
+    #external a:nth-child(3n) .sourceIcon {
+      background: #e9edf4;
+    }
+    #results {
+      margin: 0 0 15px;
+    }
+    #results h2 {
+      flex: 1;
+      overflow-wrap: anywhere;
+    }
+    #results:has(#sort[hidden]) + .row {
+      display: none;
+    }
+    #workbench {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin: 15px 0 36px;
+    }
+    #workbench > div {
+      border-radius: 16px;
+      background: #e6eee6;
+      padding: 25px;
+    }
+    #workbench > div:last-child {
+      background: #f2ecdc;
+    }
+    #workbench p {
+      margin: 10px 0;
+      color: #465c50;
+    }
+    footer {
+      border-top: 1px solid #dfe3db;
+    }
+    #links {
+      justify-content: space-between;
+      font-size: 14px;
+    }
+    #links a {
+      text-decoration: none;
+    }
+    #modal:has(#book) {
+      width: min(94vw, 900px);
+    }
+    #book td,
+    #book th {
+      min-width: 124px;
+      vertical-align: top;
+    }
+    #book td {
+      max-width: 210px;
+    }
+    #book table {
+      width: 100%;
+    }
+    #book td button {
+      margin-right: 12px;
+    }
+    #book .row label {
+      flex: 1;
+    }
+    #book form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 18px;
+    }
+    #book form label:nth-child(-n + 2),
+    #book form .row {
+      grid-column: 1/-1;
+    }
+    #book small {
+      display: block;
+      margin: 10px 0;
+    }
+    #book tr.total {
+      background: #e4ede6;
+      font-weight: bold;
+    }
+    #book td a {
+      text-decoration: underline;
+    }
+    :focus-visible {
+      outline: 3px solid #be862e;
+      outline-offset: 3px;
+    }
+    @media (max-width: 950px) {
+      #external .row {
+        grid-template-columns: 1fr 1fr;
+      }
+      nav {
+        gap: 13px;
+        font-size: 14px;
+      }
+      .hero:before {
+        bottom: 68px;
+      }
+      .hero {
+        padding-top: 40px;
+      }
+      .search label {
+        padding-inline: 10px;
+      }
+      .hero #intro {
+        margin-bottom: 26px;
+      }
+    }
+    @media (max-width: 770px) {
+      nav {
+        height: auto;
+        padding-block: 12px;
+        gap: 8px;
+        justify-content: space-between;
+      }
+      nav strong {
+        width: 100%;
+        font-size: 24px;
+      }
+      nav button {
+        font-size: 13px;
+        padding: 4px 0;
+      }
+      .hero:before {
+        background-position: 66% center;
+        background-image:
+          linear-gradient(90deg, #08211ace, #08211a40),
+          url("images/sommar.webp");
+      }
+      .hero #intro {
+        font-size: 15px;
+        max-width: 320px;
+      }
+      .hero {
+        margin-bottom: 26px;
+      }
+      #external a.outline {
+        padding: 14px 12px;
+        font-size: 14px;
+        gap: 9px;
+      }
+      #workbench {
+        grid-template-columns: 1fr;
+      }
+      #results h2 {
+        font-size: 25px;
+      }
+      .search .cta {
+        min-width: 0;
+        height: 50px;
+      }
+      .search label {
+        padding-inline: 6px;
+      }
+      #watch {
+        font-size: 13px;
+        padding: 9px;
+      }
+      .sourceIcon {
+        width: 35px;
+        height: 35px;
+      }
+      #external .row {
+        gap: 9px;
+      }
+    }
+    @media (max-width: 560px) {
+      #external .row {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding-top: 35px;
+      }
+      h1 {
+        max-width: 255px;
+      }
+      .hero #intro {
+        margin: 12px 0 22px;
+      }
+      .search {
+        padding: 9px;
+      }
+      #results h2 {
+        min-width: 62%;
+      }
+      #results {
+        align-items: center;
+      }
+      #watch {
+        margin-left: 0;
+      }
+      #book form {
+        column-gap: 10px;
+      }
+      #book td,
+      #book th {
+        min-width: 108px;
+        padding: 8px 5px;
+      }
+      #book h2 {
+        font-size: 24px;
+      }
+      #book td {
+        font-size: 13px;
+      }
+      #results {
+        flex-wrap: wrap;
+      }
+    }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -200px;
+      z-index: 10;
+      background: white;
+      padding: 12px;
+    }
+    .skip:focus {
+      top: 0;
+    }
+    #toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #173f34;
+      color: white;
+      padding: 14px 21px;
+      border-radius: 12px;
+      z-index: 20;
+      max-width: 92vw;
+      width: max-content;
+    }
+    .quick {
+      margin: -15px 0 23px;
+      font-size: 14px;
+    }
+    .quick button {
+      padding: 9px 13px;
+      background: #e6eee6;
+      border-radius: 24px;
+    }
+    #chips button {
+      background: #f0e7ce;
+    }
+    .fields {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .fields label {
+      padding: 6px 12px;
+      border: 1px solid #d6ddd6;
+      border-radius: 12px;
+      background: white;
+    }
+    .unit {
+      display: block;
+      margin-top: 8px;
+    }
+    .discount {
+      position: absolute;
+      top: 66px;
+      left: 14px;
+      background: #124c3c;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    #cards.list {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .list article {
+      display: grid;
+      grid-template-columns: 32% auto;
+      align-items: center;
+    }
+    .list .photo {
+      height: 100%;
+      max-height: 210px;
+    }
+    .list .pick {
+      grid-column: 2;
+    }
+    .list .photo {
+      grid-row: 1/3;
+    }
+    .list .save {
+      right: 12px;
+      border: 1px solid #dee5de;
+    }
+    .list .copy {
+      padding-right: 60px;
+    }
+    .list .badge {
+      max-width: 29%;
+    }
+    #watch,
+    #sort {
+      max-width: 100%;
+    }
+    #chips {
+      gap: 6px;
+    }
+    #stats {
+      line-height: 1.75;
+    }
+    button[aria-pressed="true"]:not(.save) {
+      background: #174d3e;
+      color: white;
+    }
+    textarea {
+      width: 100%;
+      padding: 10px;
+      font: inherit;
+      border: 1px solid #ccd7ce;
+      border-radius: 8px;
+      resize: vertical;
+    }
+    #content h2 {
+      margin-bottom: 13px;
+    }
+    #content .row {
+      margin: 12px 0;
+    }
+    #content h2:focus,
+    #results:focus {
+      outline: none;
+    }
+    .menuItem {
+      display: block;
+      width: 100%;
+      border-bottom: 1px solid #d6ddd6;
+      text-align: left;
+      padding: 15px 0;
+    }
+    .menuItem small {
+      display: block;
+      font-weight: 400;
+    }
+    #content input[type="checkbox"] {
+      width: 20px;
+      vertical-align: middle;
+      height: 20px;
+      margin-right: 10px;
+      accent-color: #124c3c;
+    }
+    #content progress {
+      width: 100%;
+      accent-color: #124c3c;
+    }
+    #book th {
+      position: sticky;
+      left: 0;
+      background: #f3f6f1;
+    }
+    #book td:nth-child(odd) {
+      background: #163f3606;
+    }
+    #content output {
+      display: block;
+      background: #e8f0e8;
+      padding: 14px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    #content .selected {
+      font-weight: bold;
+      background: #e4ede6;
+    }
+    #modal {
+      overscroll-behavior: contain;
+    }
+    body:has(dialog[open]) {
+      overflow: hidden;
+    }
+    .close {
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 3;
+      min-width: 40px;
+      padding: 4px;
+      border-radius: 50%;
+    }
+    #content .fields {
+      grid-template-columns: 1fr 1fr;
+    }
+    #content summary {
+      cursor: pointer;
+      font-weight: bold;
+      padding: 10px 0;
+    }
+    @media (min-width: 771px) and (max-width: 970px) {
+      nav {
+        height: auto;
+        min-height: 78px;
+        padding-block: 10px;
+        gap: 12px;
+      }
+      nav button {
+        font-size: 13px;
+      }
+    }
+    @media (max-width: 700px) {
+      .fields {
+        grid-template-columns: 1fr 1fr;
+      }
+      .quick {
+        gap: 6px;
+      }
+      .quick button {
+        padding: 10px;
+      }
+      .list .copy {
+        padding: 13px 10px;
+      }
+      .list .copy h3 {
+        font-size: 20px;
+        padding-right: 24px;
+      }
+      .list .photo {
+        max-height: 100%;
+      }
+      .list .save {
+        right: 4px;
+        top: 4px;
+        width: 33px;
+        height: 33px;
+      }
+      .list .badge,
+      .list .discount {
+        font-size: 10px;
+        left: 3px;
+        padding: 3px;
+      }
+      .list .discount {
+        top: auto;
+        bottom: 7px;
+      }
+      .list .copy b {
+        font-size: 17px;
+      }
+      .list .copy {
+        font-size: 13px;
+      }
+      .list .copy small {
+        font-size: 12px;
+      }
+      nav button {
+        min-height: 40px;
+      }
+      #content label {
+        min-width: 0;
+      }
+      #content .fields label {
+        padding: 5px;
+      }
+      #content input {
+        max-width: 100%;
+        min-width: 0;
+      }
+    }
+    @media print {
+      body:has(dialog[open]) > *:not(dialog) {
+        display: none !important;
+      }
+      body:has(dialog[open]),
+      dialog[open],
+      #bookRows {
+        overflow: visible !important;
+        position: static !important;
+        height: auto !important;
+        max-height: none !important;
+        width: auto !important;
+        max-width: none !important;
+      }
+      dialog::backdrop {
+        background: none;
+      }
+      button,
+      #toast {
+        display: none !important;
+      }
+      #book td,
+      #book th {
+        font-size: 9pt;
+        min-width: 0;
+        padding: 4px;
+      }
+      tr {
+        break-inside: avoid;
+      }
+    }
+    @media (max-width: 770px) {
+      nav {
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        gap: 2px 6px;
+        padding-block: 8px;
+      }
+      nav strong {
+        grid-column: 1/4;
+        grid-row: 1;
+      }
+      nav #saved {
+        grid-column: 4;
+        grid-row: 1;
+        font-size: 12px;
+      }
+      nav button {
+        font-size: clamp(11px, 3.35vw, 14px);
+      }
+      .hero {
+        padding-top: 27px;
+      }
+      .hero h1 {
+        max-width: none;
+        font-size: clamp(32px, 8.7vw, 46px);
+      }
+      .hero #intro {
+        margin: 10px 0 17px;
+        font-size: 14px;
+      }
+      .hero:before {
+        background-image:
+          linear-gradient(90deg, #08211aec, #08211a65),
+          url("images/sommar.webp");
+      }
+      .hero {
+        margin-bottom: 20px;
+      }
+      #results h2 {
+        min-width: 0;
+        font-size: 22px;
+      }
+      #results {
+        margin-bottom: 9px;
+      }
+      #results #sort {
+        font-size: 13px;
+        width: 100%;
+      }
+      #stats {
+        font-size: 12px;
+        margin: 6px 0 12px;
+      }
+      .quick {
+        margin-bottom: 14px;
+      }
+      .quick button {
+        font-size: 13px;
+      }
+      .row:has(#listmode) {
+        margin-bottom: 4px !important;
+        gap: 7px;
+      }
+      .row:has(#listmode) button {
+        padding: 9px 12px;
+        font-size: 14px;
+      }
+      #mapState {
+        font-size: 12px;
+      }
+      #watch {
+        font-size: 12px;
+      }
+      nav strong {
+        font-size: 22px;
+      }
+      nav strong svg {
+        width: 30px;
+      }
+    }
+    @media (max-width: 350px) {
+      nav {
+        column-gap: 3px;
+      }
+      nav strong {
+        font-size: 19px;
+      }
+    }</style
+  ><link rel="stylesheet" href="vendor/leaflet.css" />
+  <meta name="theme-color" content="#113c32" /><meta
+    name="description"
+    content="Hitta bostäder, jämför månadskostnader och planera visning och renovering."
+  /><a class="skip" href="#q">Till sökningen</a>
+  <header>
+    <nav aria-label="Huvudmeny">
+      <strong
+        ><svg
+          width="37"
+          height="38"
+          viewBox="0 0 40 40"
+          fill="none"
+          stroke="#154c3c"
+          stroke-width="3.3"
+          stroke-linecap="round"
+        >
+          <circle cx="17" cy="17" r="14" />
+          <path
+            d="M27 27L37 37M9 17L17 10L25 17M12 16V23H22V16"
+            stroke="#b48136"
+          /></svg
+        >Alla Bostäder</strong
+      ><button id="all">Sök bostad</button
+      ><button id="bookOpen">Mina objekt</button
+      ><button id="tools">Köpverktyg</button
+      ><button id="loan">Bolånekalkyl</button
+      ><button id="saved">♡ Sparade (0)</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Hitta ditt nästa hem</h1>
+      <p class="muted" id="intro"></p>
+      <form class="search" id="filters">
+        <label
+          >Var vill du bo?<input
+            maxlength="140"
+            enterkeyhint="search"
+            id="q"
+            list="cities"
+            placeholder="Ort, område eller gata"
+            type="search" /></label
+        ><label
+          >Bostadstyp<select id="type">
+            <option value="">Alla typer</option>
+            <option>Villa</option>
+            <option>Lägenhet</option>
+            <option>Fritidshus</option>
+            <option>Radhus</option>
+          </select></label
+        ><label
+          >Maxpris<select id="price">
+            <option value="">Alla priser</option>
+          </select></label
+        ><label
+          >Antal rum<select id="rooms">
+            <option value="">Alla rum</option>
+          </select></label
+        ><button class="cta">
+          <svg
+            width="19"
+            height="19"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="8" cy="8" r="6" />
+            <path d="M13 13L19 19" /></svg
+          >Sök
+        </button>
+      </form>
+      <datalist id="cities"></datalist>
+    </section>
+    <div class="quick row" id="quick">
+      <button id="moreFilters" aria-controls="extra" aria-expanded="false">
+        Fler filter</button
+      ><button id="clearFilters">Rensa</button
+      ><button id="share">Dela sökning</button>
+      <div id="chips" class="row"></div>
+    </div>
+    <div id="extra" class="fields" hidden>
+      <label
+        >Minpris, kr<input
+          id="minprice"
+          type="number"
+          min="0"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Minsta yta, m²<input
+          id="minarea"
+          type="number"
+          min="0"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Största yta, m²<input
+          id="maxarea"
+          type="number"
+          min="0"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Högst kr/m²<input
+          id="maxsqm"
+          type="number"
+          min="0"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Högst antal rum<input
+          id="maxrooms"
+          type="number"
+          min="0"
+          step=".5"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Visa endast<select id="must">
+          <option value="">Alla bostäder</option>
+          <option value="image">Med bild</option>
+          <option value="lat">Med kartposition</option>
+          <option value="lower">Sänkt pris</option>
+        </select></label
+      >
+    </div>
+    <div class="line" id="results" tabindex="-1">
+      <h2 id="count" aria-live="polite"></h2>
+      <button class="outline" id="watch">Mina sökningar</button
+      ><select class="sort" id="sort" aria-label="Sortering">
+        <option value="">Standardordning</option>
+        <option value="low">Lägst pris</option>
+        <option value="high">Högst pris</option>
+        <option value="big">Störst yta</option>
+        <option value="small">Minst yta</option>
+        <option value="many">Flest rum</option>
+        <option value="az">Adress A–Ö</option>
+        <option value="drop">Störst prissänkning (%)</option>
+        <option value="sqm">Lägst kr/m²</option>
+      </select>
+    </div>
+    <div class="row" style="margin-bottom: 18px">
+      <button class="outline" id="listmode" aria-pressed="false">Lista</button
+      ><button class="outline" id="compare" disabled>Jämför (0)</button
+      ><button class="outline" id="viewMap">Karta</button
+      ><small id="mapState"
+        >Kartan hämtas från OpenStreetMap när du öppnar den.</small
+      >
+    </div>
+    <p id="stats" class="muted"></p>
+    <section id="mapPanel" hidden><div id="map"></div></section>
+    <div class="grid" id="cards"></div>
+    <div id="more"></div>
+    <div id="ad"></div>
+    <section id="external"></section>
+    <section id="workbench">
+      <div>
+        <h3>Vilket hem passar din budget?</h3>
+        <p>
+          Samla annonslänkar och jämför pris, drift och renoveringar på samma
+          ställe.
+        </p>
+        <button id="startBook">Jämför egna objekt →</button>
+      </div>
+      <div>
+        <h3>Om räntan stiger</h3>
+        <p>
+          Se vad två procentenheter högre ränta skulle göra med din
+          månadsbudget.
+        </p>
+        <button id="tryLoan">Testa i kalkylen →</button>
+      </div>
+    </section>
+    <footer>
+      <div class="row" id="links">
+        <b>Alla Bostäder</b><button id="erase">Hantera sparade uppgifter</button
+        ><button id="backTop">Till toppen ↑</button
+        ><button id="info">Om sökningen och annonser</button>
+      </div>
+    </footer>
+  </main>
+  <div id="toast" role="status" hidden></div>
+  <dialog id="modal" aria-label="Bostadsverktyg">
+    <button class="close" aria-label="Stäng" onclick="this.parentNode.close()">
+      ×
+    </button>
+    <section id="content"></section>
+  </dialog>
+  <script src="data.js"></script>
+  <script src="vendor/leaflet.js"></script>
+  <script src="app.js"></script>
 </html>
