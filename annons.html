@@ -47,6 +47,10 @@
     Lokalt verktyg för en ny import. Alla annonser i omgången följer med vid
     export. Inget publiceras här. Spara avtal separat.
   </p>
+  <label
+    >Läs in en tidigare omgång<input type="file" id="import" accept=".json"
+  /></label>
+  <section id="batch"></section>
   <form id="editor">
     <label
       >Källkod från sources.json<input
@@ -101,8 +105,29 @@
     <label
       >Bild med godkänd licens (valfri)<input
         name="image"
+        pattern="images/[A-Za-z0-9_\-]+[.](webp|jpg|png)"
         placeholder="images/objekt123.webp"
     /></label>
+    <label
+      >Tidigare pris i kr<input type="number" min="1" name="previousPrice"
+    /></label>
+    <label
+      >Avgift och drift per månad i kr<input type="number" min="0" name="fee"
+    /></label>
+    <label>Byggår<input type="number" min="1000" name="built" /></label>
+    <label
+      >Energiklass<select name="energy">
+        <option value="">Okänd</option>
+        <option>A</option>
+        <option>B</option>
+        <option>C</option>
+        <option>D</option>
+        <option>E</option>
+        <option>F</option>
+        <option>G</option>
+      </select></label
+    >
+    <output id="sqm"></output>
     <label>Visa till och med<input name="expiry" type="date" required /></label>
     <label
       ><input name="premium" type="checkbox" /> Betald premiumplacering med
@@ -119,6 +144,126 @@
   <script>
     const rows = [],
       link = document.getElementById("download");
+    const form = document.getElementById("editor"),
+      statusBox = document.getElementById("status");
+    let editing = -1,
+      dirty = false;
+    const isoDay = (d) =>
+      new Date(d.getTime() - d.getTimezoneOffset() * 60000)
+        .toISOString()
+        .slice(0, 10);
+    form.elements.expiry.min = isoDay(new Date());
+    form.elements.built.max = new Date().getFullYear() + 10;
+    form.oninput = () => {
+      let e = form.elements;
+      document.getElementById("sqm").textContent =
+        +e.area.value > 0 && +e.price.value > 0
+          ? Math.round(e.price.value / e.area.value).toLocaleString("sv-SE") +
+            " kr/m²"
+          : "";
+    };
+    function refresh() {
+      let box = document.getElementById("batch");
+      box.replaceChildren();
+      rows.forEach((x, i) => {
+        const item = document.createElement("p");
+        item.textContent =
+          x.street +
+          " · " +
+          x.city +
+          " · " +
+          x.price.toLocaleString("sv-SE") +
+          " kr" +
+          (x.premium ? " · Premium" : "") +
+          (Date.parse(x.until) < Date.now() ? " · Utgången" : "");
+        const edit = document.createElement("button");
+        edit.textContent = "Ändra";
+        edit.onclick = () => {
+          form.reset();
+          editing = i;
+          for (const el of form.elements)
+            if (el.name) {
+              if (el.name === "premium") el.checked = x.premium;
+              else
+                el.value =
+                  el.name === "expiry"
+                    ? isoDay(new Date(x.until))
+                    : (x[el.name] ?? "");
+            }
+          form.oninput();
+          form.querySelector("button").textContent = "Spara ändringar";
+          form.scrollIntoView();
+        };
+        const del = document.createElement("button");
+        del.textContent = "Ta bort";
+        del.onclick = () => {
+          if (!confirm("Ta bort objektet ur omgången?")) return;
+          rows.splice(i, 1);
+          dirty = true;
+          resetEditor();
+          refresh();
+        };
+        item.append(edit, del);
+        box.append(item);
+      });
+      if (link.href) URL.revokeObjectURL(link.href);
+      link.href = URL.createObjectURL(
+        new Blob([JSON.stringify(rows, null, 2)], { type: "application/json" }),
+      );
+      link.textContent = "Hämta objects.json (" + rows.length + " objekt)";
+    }
+    function resetEditor() {
+      editing = -1;
+      form.reset();
+      form.oninput();
+      form.querySelector("button").textContent = "Lägg till i omgången";
+    }
+    link.onclick = () => {
+      dirty = false;
+    };
+    window.addEventListener("beforeunload", (e) => {
+      if (dirty) {
+        e.preventDefault();
+        e.returnValue = true;
+      }
+    });
+    document.getElementById("import").onchange = async (e) => {
+      try {
+        const file = e.target.files[0];
+        if (!file) return;
+        if (file.size > 5000000) throw Error();
+        const batch = JSON.parse(await file.text());
+        if (
+          !Array.isArray(batch) ||
+          !batch.every(
+            (x) =>
+              [
+                "street",
+                "city",
+                "id",
+                "url",
+                "source",
+                "type",
+                "district",
+              ].every((k) => typeof x[k] === "string" && x[k].trim()) &&
+              Number.isFinite(x.price) &&
+              Number.isFinite(Date.parse(x.until)),
+          )
+        )
+          throw Error();
+        if (rows.length && !confirm("Ersätta nuvarande omgång?")) return;
+        rows.splice(0, rows.length, ...batch);
+        dirty = false;
+        resetEditor();
+        refresh();
+        statusBox.textContent =
+          "Omgång inläst. Full validering görs vid bygge.";
+      } catch {
+        statusBox.textContent = "Kontrollera filen. Nuvarande omgång är kvar.";
+      } finally {
+        e.target.value = "";
+      }
+    };
     document.getElementById("editor").onsubmit = function (e) {
       e.preventDefault();
       let x = Object.fromEntries(new FormData(this)),
@@ -127,7 +272,18 @@
         msg.textContent = "Ange båda koordinaterna eller lämna båda tomma.";
         return;
       }
-      if (rows.some((y) => x.id === y.id || x.url === y.url)) {
+      for (let k of Object.keys(x)) x[k] = x[k].trim();
+      if (["id", "street", "city", "district"].some((k) => !x[k])) {
+        msg.textContent = "Kontrollera tomma textfält.";
+        return;
+      }
+      if (
+        rows.some(
+          (y, i) =>
+            i !== editing &&
+            (x.id === y.id || x.url.split("#")[0] === y.url.split("#")[0]),
+        )
+      ) {
         msg.textContent = "ID eller länk finns redan i omgången.";
         return;
       }
@@ -137,17 +293,26 @@
         msg.textContent = "Ange ett senare slutdatum.";
         return;
       }
-      for (let k of ["price", "area", "rooms", "lat", "lng"])
+      for (let k of [
+        "price",
+        "area",
+        "rooms",
+        "lat",
+        "lng",
+        "previousPrice",
+        "fee",
+        "built",
+      ])
         x[k] = x[k] ? Number(x[k]) : null;
       x.premium = !!x.premium;
-      rows.push(x);
-      this.reset();
-      if (link.hasAttribute("href")) URL.revokeObjectURL(link.href);
-      link.href = URL.createObjectURL(
-        new Blob([JSON.stringify(rows, null, 2)], { type: "application/json" }),
-      );
-      link.textContent = "Hämta objects.json (" + rows.length + " objekt)";
-      msg.textContent = "Tillagd. Hämta filen innan du stänger sidan.";
+      x.energy = x.energy || null;
+      if (editing < 0) rows.push(x);
+      else rows[editing] = x;
+      dirty = true;
+      resetEditor();
+      refresh();
+      msg.textContent =
+        "Sparad i omgången. Hämta filen innan du stänger sidan.";
     };
   </script>
 </html>

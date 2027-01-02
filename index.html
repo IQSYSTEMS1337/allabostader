@@ -719,10 +719,391 @@
       #results {
         flex-wrap: wrap;
       }
+    }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -200px;
+      z-index: 10;
+      background: white;
+      padding: 12px;
+    }
+    .skip:focus {
+      top: 0;
+    }
+    #toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #173f34;
+      color: white;
+      padding: 14px 21px;
+      border-radius: 12px;
+      z-index: 20;
+      max-width: 92vw;
+      width: max-content;
+    }
+    .quick {
+      margin: -15px 0 23px;
+      font-size: 14px;
+    }
+    .quick button {
+      padding: 9px 13px;
+      background: #e6eee6;
+      border-radius: 24px;
+    }
+    #chips button {
+      background: #f0e7ce;
+    }
+    .fields {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .fields label {
+      padding: 6px 12px;
+      border: 1px solid #d6ddd6;
+      border-radius: 12px;
+      background: white;
+    }
+    .unit {
+      display: block;
+      margin-top: 8px;
+    }
+    .discount {
+      position: absolute;
+      top: 66px;
+      left: 14px;
+      background: #124c3c;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    #cards.list {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .list article {
+      display: grid;
+      grid-template-columns: 32% auto;
+      align-items: center;
+    }
+    .list .photo {
+      height: 100%;
+      max-height: 210px;
+    }
+    .list .pick {
+      grid-column: 2;
+    }
+    .list .photo {
+      grid-row: 1/3;
+    }
+    .list .save {
+      right: 12px;
+      border: 1px solid #dee5de;
+    }
+    .list .copy {
+      padding-right: 60px;
+    }
+    .list .badge {
+      max-width: 29%;
+    }
+    #watch,
+    #sort {
+      max-width: 100%;
+    }
+    #chips {
+      gap: 6px;
+    }
+    #stats {
+      line-height: 1.75;
+    }
+    button[aria-pressed="true"]:not(.save) {
+      background: #174d3e;
+      color: white;
+    }
+    textarea {
+      width: 100%;
+      padding: 10px;
+      font: inherit;
+      border: 1px solid #ccd7ce;
+      border-radius: 8px;
+      resize: vertical;
+    }
+    #content h2 {
+      margin-bottom: 13px;
+    }
+    #content .row {
+      margin: 12px 0;
+    }
+    #content h2:focus,
+    #results:focus {
+      outline: none;
+    }
+    .menuItem {
+      display: block;
+      width: 100%;
+      border-bottom: 1px solid #d6ddd6;
+      text-align: left;
+      padding: 15px 0;
+    }
+    .menuItem small {
+      display: block;
+      font-weight: 400;
+    }
+    #content input[type="checkbox"] {
+      width: 20px;
+      vertical-align: middle;
+      height: 20px;
+      margin-right: 10px;
+      accent-color: #124c3c;
+    }
+    #content progress {
+      width: 100%;
+      accent-color: #124c3c;
+    }
+    #book th {
+      position: sticky;
+      left: 0;
+      background: #f3f6f1;
+    }
+    #book td:nth-child(odd) {
+      background: #163f3606;
+    }
+    #content output {
+      display: block;
+      background: #e8f0e8;
+      padding: 14px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    #content .selected {
+      font-weight: bold;
+      background: #e4ede6;
+    }
+    #modal {
+      overscroll-behavior: contain;
+    }
+    body:has(dialog[open]) {
+      overflow: hidden;
+    }
+    .close {
+      position: sticky;
+      top: 0;
+      background: white;
+      z-index: 3;
+      min-width: 40px;
+      padding: 4px;
+      border-radius: 50%;
+    }
+    #content .fields {
+      grid-template-columns: 1fr 1fr;
+    }
+    #content summary {
+      cursor: pointer;
+      font-weight: bold;
+      padding: 10px 0;
+    }
+    @media (min-width: 771px) and (max-width: 970px) {
+      nav {
+        height: auto;
+        min-height: 78px;
+        padding-block: 10px;
+        gap: 12px;
+      }
+      nav button {
+        font-size: 13px;
+      }
+    }
+    @media (max-width: 700px) {
+      .fields {
+        grid-template-columns: 1fr 1fr;
+      }
+      .quick {
+        gap: 6px;
+      }
+      .quick button {
+        padding: 10px;
+      }
+      .list .copy {
+        padding: 13px 10px;
+      }
+      .list .copy h3 {
+        font-size: 20px;
+        padding-right: 24px;
+      }
+      .list .photo {
+        max-height: 100%;
+      }
+      .list .save {
+        right: 4px;
+        top: 4px;
+        width: 33px;
+        height: 33px;
+      }
+      .list .badge,
+      .list .discount {
+        font-size: 10px;
+        left: 3px;
+        padding: 3px;
+      }
+      .list .discount {
+        top: auto;
+        bottom: 7px;
+      }
+      .list .copy b {
+        font-size: 17px;
+      }
+      .list .copy {
+        font-size: 13px;
+      }
+      .list .copy small {
+        font-size: 12px;
+      }
+      nav button {
+        min-height: 40px;
+      }
+      #content label {
+        min-width: 0;
+      }
+      #content .fields label {
+        padding: 5px;
+      }
+      #content input {
+        max-width: 100%;
+        min-width: 0;
+      }
+    }
+    @media print {
+      body:has(dialog[open]) > *:not(dialog) {
+        display: none !important;
+      }
+      body:has(dialog[open]),
+      dialog[open],
+      #bookRows {
+        overflow: visible !important;
+        position: static !important;
+        height: auto !important;
+        max-height: none !important;
+        width: auto !important;
+        max-width: none !important;
+      }
+      dialog::backdrop {
+        background: none;
+      }
+      button,
+      #toast {
+        display: none !important;
+      }
+      #book td,
+      #book th {
+        font-size: 9pt;
+        min-width: 0;
+        padding: 4px;
+      }
+      tr {
+        break-inside: avoid;
+      }
+    }
+    @media (max-width: 770px) {
+      nav {
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        gap: 2px 6px;
+        padding-block: 8px;
+      }
+      nav strong {
+        grid-column: 1/4;
+        grid-row: 1;
+      }
+      nav #saved {
+        grid-column: 4;
+        grid-row: 1;
+        font-size: 12px;
+      }
+      nav button {
+        font-size: clamp(11px, 3.35vw, 14px);
+      }
+      .hero {
+        padding-top: 27px;
+      }
+      .hero h1 {
+        max-width: none;
+        font-size: clamp(32px, 8.7vw, 46px);
+      }
+      .hero #intro {
+        margin: 10px 0 17px;
+        font-size: 14px;
+      }
+      .hero:before {
+        background-image:
+          linear-gradient(90deg, #08211aec, #08211a65),
+          url("images/sommar.webp");
+      }
+      .hero {
+        margin-bottom: 20px;
+      }
+      #results h2 {
+        min-width: 0;
+        font-size: 22px;
+      }
+      #results {
+        margin-bottom: 9px;
+      }
+      #results #sort {
+        font-size: 13px;
+        width: 100%;
+      }
+      #stats {
+        font-size: 12px;
+        margin: 6px 0 12px;
+      }
+      .quick {
+        margin-bottom: 14px;
+      }
+      .quick button {
+        font-size: 13px;
+      }
+      .row:has(#listmode) {
+        margin-bottom: 4px !important;
+        gap: 7px;
+      }
+      .row:has(#listmode) button {
+        padding: 9px 12px;
+        font-size: 14px;
+      }
+      #mapState {
+        font-size: 12px;
+      }
+      #watch {
+        font-size: 12px;
+      }
+      nav strong {
+        font-size: 22px;
+      }
+      nav strong svg {
+        width: 30px;
+      }
+    }
+    @media (max-width: 350px) {
+      nav {
+        column-gap: 3px;
+      }
+      nav strong {
+        font-size: 19px;
+      }
     }</style
   ><link rel="stylesheet" href="vendor/leaflet.css" />
+  <meta name="theme-color" content="#113c32" /><meta
+    name="description"
+    content="Hitta bostäder, jämför månadskostnader och planera visning och renovering."
+  /><a class="skip" href="#q">Till sökningen</a>
   <header>
-    <nav>
+    <nav aria-label="Huvudmeny">
       <strong
         ><svg
           width="37"
@@ -741,6 +1122,7 @@
         >Alla Bostäder</strong
       ><button id="all">Sök bostad</button
       ><button id="bookOpen">Mina objekt</button
+      ><button id="tools">Köpverktyg</button
       ><button id="loan">Bolånekalkyl</button
       ><button id="saved">♡ Sparade (0)</button>
     </nav>
@@ -752,6 +1134,8 @@
       <form class="search" id="filters">
         <label
           >Var vill du bo?<input
+            maxlength="140"
+            enterkeyhint="search"
             id="q"
             list="cities"
             placeholder="Ort, område eller gata"
@@ -788,7 +1172,60 @@
       </form>
       <datalist id="cities"></datalist>
     </section>
-    <div class="line" id="results">
+    <div class="quick row" id="quick">
+      <button id="moreFilters" aria-controls="extra" aria-expanded="false">
+        Fler filter</button
+      ><button id="clearFilters">Rensa</button
+      ><button id="share">Dela sökning</button>
+      <div id="chips" class="row"></div>
+    </div>
+    <div id="extra" class="fields" hidden>
+      <label
+        >Minpris, kr<input
+          id="minprice"
+          type="number"
+          min="0"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Minsta yta, m²<input
+          id="minarea"
+          type="number"
+          min="0"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Största yta, m²<input
+          id="maxarea"
+          type="number"
+          min="0"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Högst kr/m²<input
+          id="maxsqm"
+          type="number"
+          min="0"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Högst antal rum<input
+          id="maxrooms"
+          type="number"
+          min="0"
+          step=".5"
+          placeholder="Valfritt"
+      /></label>
+      <label
+        >Visa endast<select id="must">
+          <option value="">Alla bostäder</option>
+          <option value="image">Med bild</option>
+          <option value="lat">Med kartposition</option>
+          <option value="lower">Sänkt pris</option>
+        </select></label
+      >
+    </div>
+    <div class="line" id="results" tabindex="-1">
       <h2 id="count" aria-live="polite"></h2>
       <button class="outline" id="watch">Mina sökningar</button
       ><select class="sort" id="sort" aria-label="Sortering">
@@ -796,16 +1233,22 @@
         <option value="low">Lägst pris</option>
         <option value="high">Högst pris</option>
         <option value="big">Störst yta</option>
+        <option value="small">Minst yta</option>
+        <option value="many">Flest rum</option>
+        <option value="az">Adress A–Ö</option>
+        <option value="drop">Störst prissänkning (%)</option>
         <option value="sqm">Lägst kr/m²</option>
       </select>
     </div>
     <div class="row" style="margin-bottom: 18px">
-      <button class="outline" id="compare" disabled>Jämför (0)</button
+      <button class="outline" id="listmode" aria-pressed="false">Lista</button
+      ><button class="outline" id="compare" disabled>Jämför (0)</button
       ><button class="outline" id="viewMap">Karta</button
       ><small id="mapState"
         >Kartan hämtas från OpenStreetMap när du öppnar den.</small
       >
     </div>
+    <p id="stats" class="muted"></p>
     <section id="mapPanel" hidden><div id="map"></div></section>
     <div class="grid" id="cards"></div>
     <div id="more"></div>
@@ -831,11 +1274,14 @@
     </section>
     <footer>
       <div class="row" id="links">
-        <b>Alla Bostäder</b><button id="info">Om sökningen och annonser</button>
+        <b>Alla Bostäder</b><button id="erase">Hantera sparade uppgifter</button
+        ><button id="backTop">Till toppen ↑</button
+        ><button id="info">Om sökningen och annonser</button>
       </div>
     </footer>
   </main>
-  <dialog id="modal">
+  <div id="toast" role="status" hidden></div>
+  <dialog id="modal" aria-label="Bostadsverktyg">
     <button class="close" aria-label="Stäng" onclick="this.parentNode.close()">
       ×
     </button>

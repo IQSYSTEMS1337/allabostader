@@ -23,3 +23,13 @@ x[0]['price']=1000000
 assert sync(db,x,s)[0]['price']==1000000
 assert sync(db,[],s)==[]
 print('Register OK')
+for change in [dict(previousPrice=-1),dict(fee=True),dict(built=12),dict(energy='X'),dict(until='2099-01-01'),dict(street=' '*4),dict(url='https://www.example.org/'),dict(url='https://www.example.org/a b'),dict(lng=17,lat='60')]:
+    try:approve([dict(x[0],**change)],s)
+    except ValueError:continue
+    raise AssertionError(change)
+try:approve(x+[dict(x[0],id='extra',url=x[0]['url']+'#duplicate')],s)
+except ValueError:pass
+else:raise AssertionError('Fragment')
+s['byra']['photoRights']=True
+assert approve([dict(x[0],image='images/1.webp',built=1940,fee=2000,energy='B')],s)[0]['fee']==2000
+print('Fördjupad importkontroll OK')

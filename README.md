@@ -29,3 +29,11 @@ Kör python check.py för import och register. Kör python build.py --demo före
 
 ## Mina objekt
 Besökaren registrerar själv pris, yta, länk, drift och renoveringar för högst sex bostäder. Uppgifterna lagras i webbläsaren. Export till JSON görs via Hämta jämförelse. Vid delad enhet kan andra med samma webbläsarprofil se jämförelsen. Ta bort registrerade bostäder efter användning på en delad enhet. Kontantbehovet räknas som insats plus uppskattad renovering. Månadsbeloppet beräknas på ingående skuld. Kontrollera kostnaderna mot egna offerter. Startsidesbilden är en AI-genererad illustration.
+
+## Senaste ändringar
+
+Se [160 förbättringar](ANDRINGAR.md). Kör även python extended.py efter demobygget. För externa sökningar öppnas Google med ort eller adress och bostadstyp. Övriga filter gäller bara egna annonser. Den som delar en sökning på webben delar sökvillkoren via URL-fragmentet, inklusive eventuell gatuadress.
+
+Annonsimporten tar även emot previousPrice, fee, built och energy. Ange belopp i kronor, kombinerad avgift och drift per månad, helt årtal och klass A till G. Utelämna okända värden. Bilder måste ligga direkt i images och vara giltiga JPG-, PNG- eller WebP-filer upp till 10 MB. Annonsverktyget kan öppna och uppdatera en tidigare JSON-omgång. Kontrollera alltid avtal och källor före publicering.
+
+Köpverktygen sparar uppgifter lokalt. Demo har separat lagring. Importera tidigare exporterade jämförelser under Mina objekt. Renoveringsbudgeten är gemensam tills totalsumman överförs till ett valt objekt. Visningslistor för enskilda objekt knyts till objektets id. Återanvänd aldrig ett id för en annan bostad.

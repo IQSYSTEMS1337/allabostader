@@ -17,6 +17,7 @@ jobs:
       - run: python build.py --demo
       - run: python -m pip install playwright && python -m playwright install chromium --with-deps
       - run: python test.py
+      - run: python extended.py
       - run: python build.py
       - run: test -s dist/images/sommar.webp && grep -q '^const demo=false' dist/data.js
   publish:

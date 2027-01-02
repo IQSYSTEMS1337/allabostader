@@ -22,6 +22,8 @@ with sync_playwright() as p:
   page.click('dialog button.outline')
   page.fill('#n0','3000000')
   page.fill('#n1','600000')
+  assert page.input_value('#n4')=='3200'
+  page.fill('#n4','3000')
   assert '15 000' in page.inner_text('#result').replace('\xa0',' ')
   assert not errors,errors
   print(width,'ok')
