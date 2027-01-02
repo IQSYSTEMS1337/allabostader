@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="sv">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Annonsverktyg | Alla Bostäder</title>
+  <style>
+    body {
+      margin: 32px auto;
+      padding: 0 20px;
+      max-width: 680px;
+      background: #fbfaf6;
+      color: #124c3c;
+      font: 16px/1.5 Arial;
+    }
+    h1 {
+      font: 36px Georgia;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 13px 0;
+    }
+    input:not([type="checkbox"]),
+    select,
+    button {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #bec9bf;
+      border-radius: 8px;
+      font: inherit;
+    }
+    button {
+      background: #124c3c;
+      color: white;
+      cursor: pointer;
+    }
+    a {
+      color: inherit;
+      display: block;
+      margin: 14px 0;
+    }
+  </style>
+  <h1>Förbered en bostadsannons</h1>
+  <p>
+    Lokalt verktyg för en ny import. Alla annonser i omgången följer med vid
+    export. Inget publiceras här. Spara avtal separat.
+  </p>
+  <form id="editor">
+    <label
+      >Källkod från sources.json<input
+        name="source"
+        required
+        pattern="[a-z0-9_]+"
+    /></label>
+    <label>Unikt objekt-ID<input name="id" required /></label>
+    <label
+      >Direktlänk hos mäklaren<input
+        type="url"
+        name="url"
+        pattern="https://.+"
+        required
+    /></label>
+    <label>Gatuadress<input name="street" required /></label>
+    <label>Område<input name="district" required /></label>
+    <label>Ort<input name="city" required /></label>
+    <label
+      >Typ<select name="type">
+        <option>Villa</option>
+        <option>Radhus</option>
+        <option>Lägenhet</option>
+        <option>Fritidshus</option>
+      </select></label
+    >
+    <label
+      >Pris i kronor<input type="number" min="1" name="price" required
+    /></label>
+    <label
+      >Boarea i m²<input type="number" step="any" min="1" name="area" required
+    /></label>
+    <label
+      >Antal rum<input type="number" step=".5" min=".5" name="rooms" required
+    /></label>
+    <label
+      >Latitud för gatuvy (valfri)<input
+        type="number"
+        name="lat"
+        min="54.01"
+        max="69.99"
+        step="any"
+    /></label>
+    <label
+      >Longitud för gatuvy (valfri)<input
+        type="number"
+        name="lng"
+        min="10.01"
+        max="24.99"
+        step="any"
+    /></label>
+    <label
+      >Bild med godkänd licens (valfri)<input
+        name="image"
+        placeholder="images/objekt123.webp"
+    /></label>
+    <label>Visa till och med<input name="expiry" type="date" required /></label>
+    <label
+      ><input name="premium" type="checkbox" /> Betald premiumplacering med
+      avtal</label
+    >
+    <label
+      ><input type="checkbox" required /> Jag har kontrollerat rättigheterna för
+      objektet.</label
+    >
+    <button>Lägg till i omgången</button>
+  </form>
+  <p id="status" role="status"></p>
+  <a id="download" download="objects.json"></a>
+  <script>
+    const rows = [],
+      link = document.getElementById("download");
+    document.getElementById("editor").onsubmit = function (e) {
+      e.preventDefault();
+      let x = Object.fromEntries(new FormData(this)),
+        msg = document.getElementById("status");
+      if (Boolean(x.lat) !== Boolean(x.lng)) {
+        msg.textContent = "Ange båda koordinaterna eller lämna båda tomma.";
+        return;
+      }
+      if (rows.some((y) => x.id === y.id || x.url === y.url)) {
+        msg.textContent = "ID eller länk finns redan i omgången.";
+        return;
+      }
+      x.until = new Date(x.expiry + "T23:59:59").toISOString();
+      delete x.expiry;
+      if (Date.parse(x.until) <= Date.now()) {
+        msg.textContent = "Ange ett senare slutdatum.";
+        return;
+      }
+      for (let k of ["price", "area", "rooms", "lat", "lng"])
+        x[k] = x[k] ? Number(x[k]) : null;
+      x.premium = !!x.premium;
+      rows.push(x);
+      this.reset();
+      if (link.hasAttribute("href")) URL.revokeObjectURL(link.href);
+      link.href = URL.createObjectURL(
+        new Blob([JSON.stringify(rows, null, 2)], { type: "application/json" }),
+      );
+      link.textContent = "Hämta objects.json (" + rows.length + " objekt)";
+      msg.textContent = "Tillagd. Hämta filen innan du stänger sidan.";
+    };
+  </script>
+</html>
